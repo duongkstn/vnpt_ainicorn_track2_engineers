@@ -4,6 +4,8 @@ Competition: https://vnptai.io/age-of-ainicorns (Track 2 - The builder)
 
 Team: Engineers - Dao Nguyen Duong (duongkstn)
 
+Docker Hub Link: https://hub.docker.com/r/duongkstn/engineers_submission
+
 # I. Cách làm
 - Chạy flow hỏi đáp cơ bản
 - Chạy flow retrieval (2 version)
@@ -79,6 +81,9 @@ Thuật toán:
 # II. Installation & Inference
 
 ## 1. Installation
+
+Các file `faiss_store_with_taidng-UIT-ViQuAD2.0/index.faiss`, `faiss_store_with_taidng-UIT-ViQuAD2.0_tdtunlp-wikipedia_vi/index.faiss`, `create_knowledge_embedding/data_rag_emb_tdtunlp-wikipedia_vi.jsonl`, `create_knowledge_embedding/data_rag_emb_tdtunlp-wikipedia_vi2.jsonl`, `crawl_knowledge_data/tdtunlp-wikipedia_vi.csv`, `crawl_knowledge_data/taidng-UIT-ViQuAD2.0.csv` đều cần download ở Link: https://drive.google.com/drive/folders/1MLDlzh2OJsTB6MSJ2A269HaMX2GWxluJ?usp=sharing (Do file size lớn, không upload lên GitHub được)
+
 Ở ngoài folder, build docker image:
 ```
 sudo docker build -t engineers_submission .
@@ -124,3 +129,10 @@ tree ./logging
 - **Nếu có liên hệ thắc mắc, chạy code trục trặc vui lòng liên hệ tác giả Đào Nguyên Dương ở email: nguyenduongyht@gmail.com, telegram: @duongkstn hoặc tạo issue trên GitHub repos này**
 
 
+
+
+Đội chơi chưa thể generate ra file `submission_time.csv`. Nguyên nhân:
+- BTC Update document mà không thông báo gì, đội chơi mới biết tin lúc 0h ngày 20 tháng 12.
+- Docker đội chơi đã đóng và đưa lên Docker Hub, và trong sáng thứ 7 ngày 20 tháng 12 không thể code thêm phần `submission_time.csv` ngay lập tức (Do điều kiện máy móc ở nhà không đủ để build Docker).
+
+Mong BTC thông cảm và bỏ qua!
