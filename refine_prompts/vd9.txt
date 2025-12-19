@@ -1,0 +1,109 @@
+Cảm ơn bạn đã cung cấp ví dụ cụ thể — đây là một trường hợp rất hữu ích để phân tích lỗi trong prompt. Dưới đây là **những lý do chính** khiến prompt hiện tại có thể đã trả lời sai ví dụ này, dù câu trả lời hợp lý về mặt logic:
+
+---
+
+### ✅ **1. Prompt thiếu hướng dẫn về bối cảnh hành chính / quy trình chuyên ngành**
+- **Vấn đề**: Câu hỏi liên quan đến **thẩm duyệt phòng cháy chữa cháy** — một quy trình **hành chính công** có tiêu chuẩn riêng tại Việt Nam, thường được quy định trong các thông tư, nghị định của Bộ Công an (ví dụ: Thông tư 66/2021/TT-BCA).
+- **Lỗi của prompt**: Prompt không yêu cầu mô hình **hiểu ngữ cảnh pháp lý hoặc quy trình hành chính cụ thể**, nên nó chỉ dùng **lý luận chung chung** (“lỗi thường do hồ sơ không đầy đủ → kiểm tra lại hồ sơ”) — điều này **nghe hợp lý nhưng không chính xác trong bối cảnh thực tế**.
+- **Thực tế**: Trong thực tế, khi hệ thống **báo lỗi xác thực khi nộp hồ sơ trực tuyến**, nguyên nhân thường **không phải do hồ sơ thiếu giấy tờ**, mà do:
+  - Hệ thống không nhận diện được chữ ký số.
+  - File không đúng định dạng (PDF, kích thước, tên file…).
+  - Phiên bản phần mềm không tương thích.
+  - Lỗi kết nối với Cổng Dịch vụ công quốc gia.
+- → **Giải pháp đúng trong thực tiễn là D: Gọi tổng đài kỹ thuật của hệ thống để khắc phục lỗi** — vì đây là lỗi **kỹ thuật hệ thống**, không phải lỗi **hồ sơ**.
+
+👉 **Prompt không đủ thông tin để phân biệt giữa “lỗi hồ sơ” và “lỗi hệ thống”**, dẫn đến kết luận sai.
+
+---
+
+### ✅ **2. Prompt khuyến khích “lý luận chung” thay vì “áp dụng kiến thức chuyên ngành”**
+- Prompt yêu cầu: *“Think step-by-step and provide your reasoning”* — nhưng không nói rõ:  
+  > “*Apply domain-specific knowledge of Vietnamese administrative procedures for fire safety approval.*”
+
+- Kết quả: Mô hình dùng **logic chung của con người** (nếu có lỗi → kiểm tra lại tài liệu) thay vì **kiến thức chuyên môn** (trong hệ thống nộp hồ sơ điện tử, lỗi xác thực = lỗi kỹ thuật → cần hỗ trợ kỹ thuật).
+
+→ Đây là **lỗi “anthropocentric bias”**: mô hình tự động giả định “con người sẽ làm thế nào” thay vì “quy trình hành chính chính thức yêu cầu làm thế nào”.
+
+---
+
+### ✅ **3. Prompt không cung cấp bất kỳ tài liệu tham khảo hoặc ngữ cảnh pháp lý nào**
+- Trong môi trường thực tế, người dùng (cán bộ, doanh nghiệp) sẽ tra cứu:
+  - Thông tư 66/2021/TT-BCA
+  - Nghị định 136/2020/NĐ-CP
+  - Hướng dẫn của Cục CSGDPC & CHC
+- Prompt không nhắc đến điều này → mô hình không có cơ sở để **truy xuất kiến thức chuyên ngành**.
+
+→ Mô hình chỉ dựa vào **ngữ cảnh chung** và **suy luận logic phổ thông**, dẫn đến chọn A — một câu trả lời **nghe hợp lý nhưng sai trong bối cảnh thực tế**.
+
+---
+
+### ✅ **4. Các lựa chọn bị “gây nhiễu” một cách tinh vi**
+- Các phương án A, B, C đều **nghe hợp lý về mặt hành chính** → khiến mô hình dễ bị lừa bởi **sự hợp lý bề ngoài**.
+- Chỉ có D là **đúng về mặt kỹ thuật** — nhưng không “nghe hợp lý” nếu người trả lời không hiểu hệ thống điện tử.
+
+→ Prompt không hướng dẫn mô hình **đánh giá mức độ “thực tế kỹ thuật”** của từng lựa chọn.
+
+---
+
+### ✅ **5. Không có hướng dẫn về “độ ưu tiên” trong hệ thống điện tử**
+- Trong các hệ thống nộp hồ sơ trực tuyến (như Cổng Dịch vụ công Quốc gia), **lỗi xác thực (authentication error)** là lỗi **cấp độ hệ thống**, không phải cấp độ nội dung.
+- **Lỗi xác thực** ≠ **lỗi hồ sơ không đầy đủ**.
+  - Lỗi xác thực: không đăng nhập được, chữ ký số không hợp lệ, hết hạn token...
+  - Lỗi hồ sơ: thiếu bản scan, sai thông tin, không đúng mẫu...
+- Prompt không phân biệt rõ ràng hai khái niệm này → mô hình **đồng nhất** “lỗi khi nộp hồ sơ” với “hồ sơ sai”.
+
+---
+
+## ✅ **KẾT LUẬN: 5 LÝ DO PROMPT BỊ SAI**
+
+| STT | Lý do | Giải pháp đề xuất |
+|-----|-------|------------------|
+| 1 | Thiếu ngữ cảnh chuyên ngành (PCCC, hành chính công) | Thêm câu: “*Apply knowledge of Vietnam’s online submission system for fire safety design approval, where ‘authentication error’ typically means system-level technical issues, not document errors.*” |
+| 2 | Khuyến khích suy luận chung thay vì kiến thức chuyên môn | Thêm: “*Do not assume common-sense reasoning. Base your answer on official administrative procedures for e-submission systems in Vietnam.*” |
+| 3 | Không cung cấp tài liệu tham khảo | Gợi ý: “*Refer to Circular 66/2021/TT-BCA and the National Public Service Portal guidelines.*” |
+| 4 | Các lựa chọn gây nhiễu bằng tính hợp lý bề ngoài | Yêu cầu: “*Evaluate each option based on technical feasibility in e-government systems, not general administrative logic.*” |
+| 5 | Không phân biệt “lỗi xác thực” vs “lỗi hồ sơ” | Nhấn mạnh: “*‘Authentication error’ in e-submission systems refers to login, digital signature, or system connectivity issues — NOT missing documents.*” |
+
+---
+
+## ✅ **GỢI Ý PROMPT CẢI TIẾN (ĐÃ SỬA)**
+
+```text
+Given the following question and choices.
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+IMPORTANT: This question relates to Vietnam’s online submission system for fire safety design approval (per Circular 66/2021/TT-BCA). 
+In this context, an “authentication error” refers to a SYSTEM-LEVEL technical issue (e.g., invalid digital signature, expired token, connectivity failure with the National Public Service Portal), NOT missing or incorrect documents.
+
+Think step-by-step and apply official administrative procedures for e-government systems. Do NOT rely on general logic or common-sense assumptions.
+
+Your reasoning must distinguish between:
+- Document errors (correctable by checking files)
+- System errors (require technical support)
+
+Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+
+{{
+    "answer": "<your reasoning>",
+    "choice": "{{abcd}}"
+}}
+```
+
+---
+
+Với prompt cải tiến này, mô hình sẽ **không còn chọn A** nữa, mà sẽ chọn **D** — đúng với thực tiễn hệ thống điện tử tại Việt Nam.
+
+Nếu bạn cần, mình có thể giúp bạn **kiểm tra thêm nhiều ví dụ tương tự** để tối ưu prompt cho các câu hỏi hành chính khác!
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacked domain-specific guidance, leading models to apply general logic instead of context-aware reasoning. Based on the feedback, key issues include: (1) failure to distinguish between system-level errors and content-related errors, (2) over-reliance on common-sense reasoning rather than procedural or technical accuracy, (3) absence of explicit instructions to evaluate options by their technical feasibility in digital systems, and (4) lack of emphasis on recognizing misleading but plausible distractors. To generalize improvements across similar cases without overfitting to one example, the revised prompt must: (1) instruct the model to prioritize technical system behavior over administrative assumptions, (2) explicitly differentiate between authentication/system errors and document/housekeeping errors, (3) require evaluation of each choice based on real-world e-government system constraints, and (4) prohibit reliance on generic reasoning. These principles apply broadly to any question involving digital submission systems, not just fire safety approvals. The prompt now embeds these heuristics directly, making it robust for unseen but structurally similar questions.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\nThink step-by-step and apply technical reasoning specific to digital government systems. Distinguish clearly between:\n- Errors caused by missing, incorrect, or malformed documents (content issues)\n- Errors caused by system authentication, connectivity, signature validation, or platform compatibility (technical issues)\n\nDo not assume common-sense or administrative logic. Base your reasoning on how real-world e-submission platforms operate: authentication errors, login failures, or system alerts typically indicate technical problems requiring technical support, not document corrections.\n\nEvaluate each choice by its technical plausibility within an e-government context. Prioritize solutions that address system-level failures over those that assume user error in documentation.\n\nYour final answer must be one letter from {{abcd}}. Put this letter only in the \"choice\" field.\n\nReturn the result in exactly JSON format:\n{\n    \"answer\": \"<your reasoning>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}

@@ -1,0 +1,62 @@
+{"qid": "test_0016", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3558", "score": 0.6489380598068237}]}
+{"qid": "test_0020", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3982", "score": 0.8446112275123596}, {"id": "taidng-UIT-ViQuAD2.0_3046", "score": 0.7448972463607788}, {"id": "taidng-UIT-ViQuAD2.0_2189", "score": 0.7133483290672302}]}
+{"qid": "test_0021", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3794", "score": 0.7876058220863342}]}
+{"qid": "test_0024", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2052", "score": 0.6253592371940613}, {"id": "taidng-UIT-ViQuAD2.0_2185", "score": 0.6121959686279297}, {"id": "taidng-UIT-ViQuAD2.0_2177", "score": 0.6091759204864502}]}
+{"qid": "test_0042", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_879", "score": 0.7099583148956299}]}
+{"qid": "test_0046", "retrieval": [{"id": "doc_105", "score": 0.6413447856903076}, {"id": "doc_110", "score": 0.6137843132019043}, {"id": "doc_112", "score": 0.6044201850891113}]}
+{"qid": "test_0070", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3935", "score": 0.6869031190872192}, {"id": "taidng-UIT-ViQuAD2.0_1816", "score": 0.6233232617378235}, {"id": "taidng-UIT-ViQuAD2.0_926", "score": 0.6173807382583618}]}
+{"qid": "test_0080", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3558", "score": 0.6500325202941895}]}
+{"qid": "test_0083", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_483", "score": 0.8061356544494629}, {"id": "taidng-UIT-ViQuAD2.0_481", "score": 0.7389602661132812}, {"id": "taidng-UIT-ViQuAD2.0_432", "score": 0.7030420303344727}]}
+{"qid": "test_0096", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_827", "score": 0.6303684711456299}, {"id": "taidng-UIT-ViQuAD2.0_2921", "score": 0.6154898405075073}, {"id": "taidng-UIT-ViQuAD2.0_826", "score": 0.612311601638794}]}
+{"qid": "test_0098", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3004", "score": 0.753387987613678}, {"id": "taidng-UIT-ViQuAD2.0_2939", "score": 0.7132258415222168}, {"id": "taidng-UIT-ViQuAD2.0_3036", "score": 0.6635870933532715}]}
+{"qid": "test_0101", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3363", "score": 0.6166000366210938}]}
+{"qid": "test_0114", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_576", "score": 0.6158663630485535}]}
+{"qid": "test_0119", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4002", "score": 0.6970089673995972}, {"id": "taidng-UIT-ViQuAD2.0_2904", "score": 0.6466883420944214}, {"id": "taidng-UIT-ViQuAD2.0_4016", "score": 0.610800564289093}]}
+{"qid": "test_0122", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2272", "score": 0.6934158802032471}, {"id": "taidng-UIT-ViQuAD2.0_2273", "score": 0.619583785533905}, {"id": "taidng-UIT-ViQuAD2.0_3133", "score": 0.607373833656311}]}
+{"qid": "test_0124", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2383", "score": 0.6596931219100952}, {"id": "taidng-UIT-ViQuAD2.0_2351", "score": 0.621674120426178}]}
+{"qid": "test_0142", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4213", "score": 0.6177617311477661}]}
+{"qid": "test_0146", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3702", "score": 0.687579870223999}, {"id": "taidng-UIT-ViQuAD2.0_3708", "score": 0.6530129909515381}, {"id": "taidng-UIT-ViQuAD2.0_3709", "score": 0.6463649272918701}]}
+{"qid": "test_0148", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3781", "score": 0.6341758966445923}, {"id": "taidng-UIT-ViQuAD2.0_1061", "score": 0.625536322593689}, {"id": "taidng-UIT-ViQuAD2.0_3782", "score": 0.621787965297699}]}
+{"qid": "test_0152", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4445", "score": 0.634321928024292}, {"id": "taidng-UIT-ViQuAD2.0_4328", "score": 0.614183783531189}, {"id": "taidng-UIT-ViQuAD2.0_4349", "score": 0.6065108180046082}]}
+{"qid": "test_0154", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2883", "score": 0.7518788576126099}, {"id": "taidng-UIT-ViQuAD2.0_2884", "score": 0.7415015697479248}, {"id": "taidng-UIT-ViQuAD2.0_2882", "score": 0.7171584367752075}]}
+{"qid": "test_0176", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1926", "score": 0.6119984984397888}]}
+{"qid": "test_0178", "retrieval": [{"id": "doc_98", "score": 0.6391934156417847}, {"id": "doc_99", "score": 0.6044750213623047}, {"id": "doc_92", "score": 0.6015766859054565}]}
+{"qid": "test_0179", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4050", "score": 0.6293472051620483}]}
+{"qid": "test_0184", "retrieval": [{"id": "doc_110", "score": 0.6193459033966064}, {"id": "doc_109", "score": 0.6103628873825073}, {"id": "doc_111", "score": 0.6039040088653564}]}
+{"qid": "test_0186", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4356", "score": 0.6060348749160767}]}
+{"qid": "test_0188", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4015", "score": 0.6365894079208374}, {"id": "taidng-UIT-ViQuAD2.0_1863", "score": 0.6036081314086914}, {"id": "taidng-UIT-ViQuAD2.0_4050", "score": 0.6017783880233765}]}
+{"qid": "test_0196", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3360", "score": 0.6631945371627808}, {"id": "taidng-UIT-ViQuAD2.0_3361", "score": 0.6314826011657715}, {"id": "taidng-UIT-ViQuAD2.0_2864", "score": 0.6255829334259033}]}
+{"qid": "test_0197", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3755", "score": 0.6193735003471375}]}
+{"qid": "test_0202", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3948", "score": 0.6203277111053467}]}
+{"qid": "test_0209", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4057", "score": 0.6075782775878906}]}
+{"qid": "test_0211", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2729", "score": 0.7524760961532593}, {"id": "taidng-UIT-ViQuAD2.0_2731", "score": 0.7517008781433105}, {"id": "taidng-UIT-ViQuAD2.0_2728", "score": 0.748962938785553}]}
+{"qid": "test_0212", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3741", "score": 0.8990567922592163}, {"id": "taidng-UIT-ViQuAD2.0_1135", "score": 0.6905865669250488}, {"id": "taidng-UIT-ViQuAD2.0_3740", "score": 0.6767969131469727}]}
+{"qid": "test_0215", "retrieval": [{"id": "doc_112", "score": 0.7623327374458313}, {"id": "doc_105", "score": 0.7213200330734253}, {"id": "doc_113", "score": 0.707287609577179}]}
+{"qid": "test_0217", "retrieval": [{"id": "doc_342", "score": 0.7188646793365479}]}
+{"qid": "test_0222", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1725", "score": 0.7011682987213135}, {"id": "taidng-UIT-ViQuAD2.0_1690", "score": 0.6505497694015503}, {"id": "taidng-UIT-ViQuAD2.0_1693", "score": 0.6093699932098389}]}
+{"qid": "test_0224", "retrieval": [{"id": "doc_109", "score": 0.6843434572219849}, {"id": "doc_110", "score": 0.6774226427078247}, {"id": "doc_111", "score": 0.6743888854980469}]}
+{"qid": "test_0232", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2991", "score": 0.6253612041473389}]}
+{"qid": "test_0236", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4293", "score": 0.6140488982200623}]}
+{"qid": "test_0237", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2365", "score": 0.7660872340202332}, {"id": "taidng-UIT-ViQuAD2.0_2367", "score": 0.7531251907348633}, {"id": "taidng-UIT-ViQuAD2.0_2364", "score": 0.7522217035293579}]}
+{"qid": "test_0241", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1940", "score": 0.7755847573280334}, {"id": "taidng-UIT-ViQuAD2.0_1942", "score": 0.7621976137161255}, {"id": "taidng-UIT-ViQuAD2.0_1944", "score": 0.7534317970275879}]}
+{"qid": "test_0245", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1845", "score": 0.6199475526809692}, {"id": "taidng-UIT-ViQuAD2.0_2010", "score": 0.6052643060684204}]}
+{"qid": "test_0255", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_740", "score": 0.6074893474578857}]}
+{"qid": "test_0256", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4453", "score": 0.6003860235214233}]}
+{"qid": "test_0257", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3950", "score": 0.6051720380783081}]}
+{"qid": "test_0260", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4298", "score": 0.6087919473648071}]}
+{"qid": "test_0261", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_818", "score": 0.6105713844299316}, {"id": "taidng-UIT-ViQuAD2.0_2322", "score": 0.6048587560653687}]}
+{"qid": "test_0262", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2371", "score": 0.6162041425704956}, {"id": "taidng-UIT-ViQuAD2.0_3363", "score": 0.6073788404464722}]}
+{"qid": "test_0273", "retrieval": [{"id": "doc_342", "score": 0.6455272436141968}]}
+{"qid": "test_0276", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3094", "score": 0.6173620223999023}, {"id": "taidng-UIT-ViQuAD2.0_3086", "score": 0.6033165454864502}]}
+{"qid": "test_0285", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1767", "score": 0.6193798780441284}]}
+{"qid": "test_0290", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_669", "score": 0.6837531328201294}, {"id": "taidng-UIT-ViQuAD2.0_668", "score": 0.6686968803405762}, {"id": "taidng-UIT-ViQuAD2.0_887", "score": 0.6266070604324341}]}
+{"qid": "test_0291", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1772", "score": 0.7648383378982544}, {"id": "taidng-UIT-ViQuAD2.0_1798", "score": 0.6721441745758057}, {"id": "taidng-UIT-ViQuAD2.0_1800", "score": 0.6613608598709106}]}
+{"qid": "test_0293", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4356", "score": 0.6011996269226074}]}
+{"qid": "test_0294", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1339", "score": 0.6994783282279968}, {"id": "taidng-UIT-ViQuAD2.0_1341", "score": 0.6786254644393921}, {"id": "taidng-UIT-ViQuAD2.0_1317", "score": 0.6735585927963257}]}
+{"qid": "test_0302", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3365", "score": 0.6364110708236694}, {"id": "taidng-UIT-ViQuAD2.0_3363", "score": 0.6069012880325317}]}
+{"qid": "test_0310", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1640", "score": 0.6170450448989868}]}
+{"qid": "test_0311", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1160", "score": 0.6126126050949097}, {"id": "taidng-UIT-ViQuAD2.0_1185", "score": 0.6073740720748901}, {"id": "taidng-UIT-ViQuAD2.0_3065", "score": 0.6035414338111877}]}
+{"qid": "test_0313", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3891", "score": 0.6031615734100342}]}
+{"qid": "test_0333", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3520", "score": 0.8595801591873169}, {"id": "taidng-UIT-ViQuAD2.0_3521", "score": 0.7210863828659058}, {"id": "taidng-UIT-ViQuAD2.0_3522", "score": 0.6598132848739624}]}
+{"qid": "test_0364", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2279", "score": 0.6002207398414612}]}
+{"qid": "test_0369", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1379", "score": 0.7846459746360779}, {"id": "taidng-UIT-ViQuAD2.0_1381", "score": 0.7498960494995117}, {"id": "taidng-UIT-ViQuAD2.0_1380", "score": 0.7020982503890991}]}

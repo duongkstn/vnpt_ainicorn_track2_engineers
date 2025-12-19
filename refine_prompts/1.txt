@@ -1,0 +1,175 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất chi tiết và có giá trị để phân tích. Dưới đây là phân tích **tại sao prompt hiện tại có thể đã trả lời sai** ví dụ này, kèm theo các **nguyên nhân cụ thể** và **gợi ý cải tiến**.
+
+---
+
+### ✅ **Câu trả lời đúng trong ví dụ này là: B: Khỉ vàng**
+
+**Lý do:**  
+Trong toàn bộ đoạn văn, **“khỉ vàng”** được nhắc đến **liên tục và cụ thể** như là loài được sử dụng **phổ biến nhất** trong sản xuất vắc-xin bại liệt và vắc-xin phòng virus H5N1, đặc biệt ở Việt Nam. Các câu khẳng định rõ ràng:
+
+- *“Khỉ vàng là nguồn nguyên liệu đầu để sản xuất hàng chục triệu liều văcxin bại liệt mỗi năm...”*  
+- *“Người ta đã sử dụng tế bào thận khỉ vàng để làm công việc đó”*  
+- *“Khỉ vàng lại là vật thí nghiệm để thử phản ứng các loại vắc-xin H5N1, H1N1...”*  
+- *“Ở Việt Nam... khỉ vàng được nuôi trên đảo Rều phục vụ sản xuất văcxin...”*  
+- Câu hỏi hỏi rõ: *“Loài khỉ nào được sử dụng phổ biến nhất trong sản xuất vắc-xin bại liệt và các loại vắc-xin phòng virus H5N1 ở Việt Nam?”* → **“Khỉ vàng”** là đáp án duy nhất được nhắc đến **trực tiếp, lặp lại, và gắn với cả hai loại vắc-xin**.
+
+---
+
+## ❌ **Tại sao prompt hiện tại có thể trả lời sai?**
+
+### 1. **Prompt quá chung chung, thiếu hướng dẫn phân tích chi tiết**
+> *“Think step-by-step and provide your reasoning...”*
+
+→ **Vấn đề:** Prompt yêu cầu “think step-by-step”, nhưng **không chỉ định cách thức phân tích**. Model có thể:
+- Bỏ qua chi tiết quan trọng (như “khỉ vàng” được nhắc 7–8 lần).
+- Bị đánh lừa bởi thông tin “khỉ đuôi dài” xuất hiện nhiều hơn về mặt **số lần xuất hiện** (đây là lỗi phổ biến của AI: nhầm giữa “xuất hiện nhiều” và “liên quan trực tiếp nhất”).
+- Tập trung vào phần “IV. Ở Việt Nam” mà quên so sánh toàn bộ nội dung.
+
+👉 **Hậu quả:** Model chọn **A: Khỉ đuôi dài** vì nó xuất hiện nhiều hơn trong toàn văn bản (đặc biệt ở phần III và IV), nhưng **không phân biệt được mức độ liên quan trực tiếp đến câu hỏi**.
+
+### 2. **Không yêu cầu trích dẫn dẫn chứng cụ thể**
+Prompt không yêu cầu model **trích dẫn câu văn** hoặc **đánh dấu đoạn văn hỗ trợ**.  
+→ Model có thể “đoán” thay vì “chứng minh”.
+
+👉 **Ví dụ sai có thể xảy ra:**  
+*“Khỉ đuôi dài được nuôi nhiều nhất ở Việt Nam → nên có thể là dùng để sản xuất vắc-xin → chọn A.”*  
+→ Sai vì: “Nuôi nhiều nhất” ≠ “Dùng để sản xuất vắc-xin bại liệt và H5N1”.  
+→ **Khỉ vàng** là **loại cụ thể** được chọn để chiết tế bào thận → **liên quan trực tiếp**.
+
+### 3. **Không phân biệt giữa “loài được nuôi nhiều” và “loài được dùng cho mục đích cụ thể”**
+Câu hỏi hỏi:  
+> *“Loài khỉ nào được sử dụng **phổ biến nhất trong sản xuất vắc-xin bại liệt và H5N1**?”*
+
+→ Đây là câu hỏi **chức năng**, không phải **số lượng**.
+
+Prompt hiện tại không hướng dẫn model phân biệt:
+- “Nuôi nhiều” → khỉ đuôi dài (III)
+- “Dùng để chiết tế bào thận, sản xuất vắc-xin” → khỉ vàng (I, II, IV)
+
+→ Model có thể bị “lừa” bởi lượng thông tin về khỉ đuôi dài.
+
+### 4. **Không có hướng dẫn xử lý “ngôn ngữ lặp lại” hoặc “đồng nghĩa”**
+“Khỉ vàng” và “khỉ đuôi dài” có thể bị nhầm lẫn vì:
+- Khỉ vàng là một **loại** khỉ đuôi dài (về mặt sinh học).
+- Nhưng trong văn bản, **“khỉ vàng”** được dùng như một **tên gọi cụ thể** cho loài được dùng trong sản xuất vắc-xin, trong khi “khỉ đuôi dài” là nhóm rộng hơn.
+
+Prompt hiện tại không yêu cầu model **phân loại cấp độ cụ thể** → dễ nhầm lẫn.
+
+### 5. **Không có ràng buộc về “đáp án phải dựa trên thông tin trong đoạn”**
+Prompt không nhắc:  
+> *“Chỉ sử dụng thông tin trong đoạn văn để trả lời. Không suy diễn ngoài.”*
+
+→ Model có thể đưa ra kiến thức bên ngoài (ví dụ: “Tôi biết khỉ đuôi dài là loài phổ biến nhất trong thí nghiệm”) → dẫn đến sai.
+
+---
+
+## ✅ **Gợi ý cải tiến prompt để tránh lỗi này**
+
+Dưới đây là phiên bản **prompt đã được tối ưu** để xử lý chính xác ví dụ này:
+
+```text
+Given the following question and choices, along with a context passage.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+<context>
+{{context}}
+</context>
+
+Please follow these steps:
+1. Identify the exact question being asked — what specific information is required?
+2. Scan the context for all mentions of animals (especially the choices: A, B, C, D).
+3. For each choice, find **direct evidence** in the text that links it to the **specific function** mentioned in the question (e.g., “sản xuất vắc-xin bại liệt và H5N1”).
+4. Ignore general information (e.g., “nuôi nhiều nhất”, “có ở Việt Nam”) unless it directly supports the function in the question.
+5. Choose the option with the **most specific, repeated, and directly relevant** evidence.
+6. Your reasoning must include at least 2 direct quotes from the text supporting your answer.
+7. Your final answer must be one letter from {{abcd}}.
+
+Return the result in exactly JSON format:
+
+{
+    "answer": "<your reasoning, including quotes>",
+    "choice": "{{abcd}}"
+}
+```
+
+---
+
+### ✅ Kết quả khi dùng prompt cải tiến:
+- Model sẽ trích dẫn:
+  > *“Khỉ vàng là nguồn nguyên liệu đầu để sản xuất hàng chục triệu liều văcxin bại liệt mỗi năm...”*
+  > *“Khỉ vàng lại là vật thí nghiệm để thử phản ứng các loại vắc-xin H5N1, H1N1...”*
+- So sánh: Không có câu nào nói “khỉ đuôi dài” được dùng để sản xuất vắc-xin H5N1 → chỉ nói chung chung là “nuôi nhiều”.
+- Kết luận: **B: Khỉ vàng** → **Đúng 100%**
+
+---
+
+## 📌 Tóm tắt nguyên nhân prompt cũ sai:
+
+| Nguyên nhân | Giải thích | Hậu quả |
+|------------|------------|---------|
+| 1. Không hướng dẫn trích dẫn dẫn chứng | Model đoán, không chứng minh | Chọn đáp án “xuất hiện nhiều” thay vì “liên quan trực tiếp” |
+| 2. Không phân biệt “số lượng nuôi” và “mục đích sử dụng” | Nhầm “khỉ đuôi dài” (đa số) với “khỉ vàng” (đúng chức năng) | Chọn A thay vì B |
+| 3. Không yêu cầu phân tích chức năng câu hỏi | Không nhận ra câu hỏi hỏi “sản xuất vắc-xin” cụ thể | Bỏ qua chi tiết quan trọng |
+| 4. Không cấm suy diễn bên ngoài | Model dùng kiến thức chung thay vì dựa vào văn bản | Có thể sai hoàn toàn |
+| 5. Không ràng buộc về độ cụ thể | Không phân biệt “khỉ vàng” là một loại khỉ đuôi dài | Gây nhầm lẫn khái niệm |
+
+---
+
+## ✅ Kết luận
+
+**Prompt hiện tại không đủ “cứng” để buộc AI phân tích sâu và trích dẫn dẫn chứng.**  
+→ Nó **để trống quá nhiều**, khiến model dễ bị “lạc hướng” bởi lượng thông tin nhiễu.
+
+👉 **Giải pháp:**  
+**Thêm hướng dẫn trích dẫn, phân tích chức năng, và loại bỏ thông tin không liên quan** — sẽ giúp prompt **đạt độ chính xác cao** với các câu hỏi đọc hiểu dạng này, đặc biệt trong ngữ cảnh tiếng Việt có nhiều chi tiết lặp và gây nhiễu.
+
+Nếu bạn cần, mình có thể giúp bạn **tự động hóa prompt này** để áp dụng cho hàng trăm câu hỏi tương tự — chỉ cần cung cấp thêm vài ví dụ nữa!
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacked structured guidance for evidence-based reasoning, leading to common AI errors such as confusing frequency of mention with relevance, ignoring direct functional links, and over-relying on general knowledge. Based on the feedback, the improved prompt must enforce: (1) explicit extraction of direct textual evidence with quotes, (2) strict focus on the specific function asked in the question (not general occurrence), (3) rejection of irrelevant information (e.g., population size vs. usage purpose), (4) prohibition of external knowledge, and (5) clear step-by-step analysis to avoid heuristic biases. These principles are generalizable across reading comprehension tasks, especially in noisy or detail-rich contexts. The revised prompt ensures the model behaves like a careful analyst, not a pattern matcher.",
+    "better_prompt": "Given the following question and choices, along with a context passage:\n\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\n<context>\n{{context}}\n</context>\n\nFollow these steps precisely:\n1. Identify the exact information requested by the question — focus on the specific function, purpose, or relationship being asked.\n2. Scan the context for all mentions of the entities listed in the choices (A, B, C, D).\n3. For each choice, locate and extract direct, unambiguous evidence from the text that links it to the specific function mentioned in the question. Do not infer or assume — only use explicit statements.\n4. Ignore any information that does not directly relate to the function in the question (e.g., population size, geographic distribution, or general descriptions unless tied to the function).\n5. Compare the strength of evidence across choices. Select the option supported by the most specific, repeated, and functionally relevant direct quotes.\n6. Your reasoning must include at least two direct quotes from the context that support your choice. Quote them exactly as they appear.\n7. Do not use any external knowledge. Your answer must be derived solely from the provided context.\n8. Your final answer must be exactly one letter from {{abcd}}.\n\nReturn the result in exactly JSON format:\n{\n    \"answer\": \"<your reasoning, including at least two direct quotes from the context>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}
+
+
+
+
+
+
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+Given the following question and choices, along with a context passage:
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+<context>
+{{context}}
+</context>
+
+Follow these steps precisely:
+1. Identify the exact information requested by the question — focus on the specific function, purpose, or relationship being asked.
+2. Scan the context for all mentions of the entities listed in the choices (A, B, C, D).
+3. For each choice, locate and extract direct, unambiguous evidence from the text that links it to the specific function mentioned in the question. Do not infer or assume — only use explicit statements.
+4. Ignore any information that does not directly relate to the function in the question (e.g., population size, geographic distribution, or general descriptions unless tied to the function).
+5. Compare the strength of evidence across choices. Select the option supported by the most specific, repeated, and functionally relevant direct quotes.
+6. Your reasoning must include at least two direct quotes from the context that support your choice. Quote them exactly as they appear.
+7. Do not use any external knowledge. Your answer must be derived solely from the provided context.
+8. Your final answer must be exactly one letter from {{abcd}}.
+
+Return the result in exactly JSON format:
+{
+    "answer": "<your reasoning, including at least two direct quotes from the context>",
+    "choice": "{{abcd}}"
+}
+

@@ -1,0 +1,22 @@
+Here is the final prompt in JSON format:
+
+```
+{
+  "improvement_reasoning": "The final prompt synthesizes key improvements, corrections, and additional constraints from the refined prompts. It prioritizes clarity, correctness, and task performance by merging overlapping ideas and resolving conflicts. The resulting prompt provides a comprehensive guide for analyzing questions and choices, emphasizing logical consistency, evidence-based reasoning, and adherence to specific protocols.",
+  "final_prompt": "Given the question and choices, follow these steps to provide your answer:
+
+1. Carefully read the question and identify the key information being asked.
+2. Analyze each choice individually, determining whether it is correct or incorrect based solely on the information in the question and logical reasoning. Explicitly state why each incorrect choice is wrong.
+3. Evaluate the logical consistency, relevance to the question, and plausibility of each choice. Eliminate choices that are factually incorrect, irrelevant, or contradicted by the question.
+4. Apply relevant physical, mathematical, or logical principles implied by the question, writing explicit expressions or equations for the quantities involved.
+5. Simplify expressions and compute the required ratio, difference, or value. Check that all terms in your final expression are dimensionally consistent and make physical sense.
+6. Select the single best choice based solely on the information provided, ensuring it matches your reasoning and is not contradicted by the analysis.
+7. Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+{
+  "answer": "<your step-by-step reasoning>",
+  "choice": "{{abcd}}"
+}"
+}
+```

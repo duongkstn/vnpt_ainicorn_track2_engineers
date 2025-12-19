@@ -1,0 +1,135 @@
+Cảm ơn bạn đã cung cấp ví dụ cụ thể và chi tiết. Dưới đây là phân tích **nguyên nhân tại sao prompt hiện tại có thể đã trả lời sai** ví dụ này — dù câu trả lời đúng là **C**, và mô hình đã đưa ra lý luận hợp lý nhưng **vẫn có thể chọn sai** trong một số trường hợp (hoặc bạn đang nói rằng mô hình đã chọn sai, nhưng trong ví dụ bạn cung cấp, lý luận lại *đúng* — nên chúng ta sẽ phân tích cả hai khả năng).
+
+---
+
+### ✅ **Giả định 1: Mô hình đã chọn đúng (C) nhưng bạn cho rằng nó "sai" vì lý do nào đó?**
+Nếu mô hình đã chọn **C** và đưa ra lý luận chính xác như trong ví dụ, thì **nó không sai** — và có thể bạn đang nhầm lẫn giữa “lý luận sai” và “chọn sai”. Trong trường hợp này, prompt **hoạt động đúng**.
+
+> 🔍 **Tuy nhiên, nếu bạn nói rằng mô hình đã chọn sai (ví dụ: chọn A, B hoặc D)** — thì đây là vấn đề cần phân tích sâu.
+
+---
+
+## ✅ **Giả định 2: Mô hình đã chọn SAI (chọn A, B hoặc D) dù lý luận đúng — Đây là vấn đề chính cần giải quyết**
+
+Dù lý luận trong phần `"answer"` rất chính xác và đầy đủ, nhưng nếu mô hình **chọn sai chữ cái** ở `"choice"`, thì có thể do **một số lỗi thiết kế trong prompt**. Dưới đây là các **nguyên nhân chính** khiến prompt này có thể dẫn đến sai lầm trong trường hợp này:
+
+---
+
+### 🔴 **1. Mô hình không “gắn kết” lý luận với lựa chọn cuối cùng**
+- Prompt yêu cầu:  
+  > *“Think step-by-step and provide your reasoning in the 'answer' field. Your final answer must be one letter from {{abcd}}. Put this letter only in the 'choice' field”*
+
+- Nhưng **mô hình có thể bị phân tâm** bởi:
+  - Việc viết lý luận dài, chi tiết → mất tập trung vào việc **đối chiếu kết luận với các lựa chọn**.
+  - Trong ví dụ, mô hình viết:  
+    > *“Do đó, phương án đúng là C: 01 bản chính báo cáo tự đánh giá và 01 bản chính công văn đăng ký.”*  
+    → **Rõ ràng đã kết luận đúng**, nhưng nếu prompt không được thiết kế để **bắt buộc mô hình phải trích dẫn chính xác từ lựa chọn**, thì mô hình có thể **“tự suy diễn”** và chọn sai do:
+    - Nhầm lẫn giữa số lượng (1 vs 2)
+    - Đọc nhầm “bản chính” thành “bản sao”
+    - Hoặc do **định dạng không rõ ràng** giữa phần lý luận và phần chọn.
+
+👉 **Vấn đề**: Prompt **không yêu cầu mô hình phải “đối chiếu trực tiếp”** từng lựa chọn để loại trừ.  
+→ Mô hình có thể “đoán” thay vì “phân tích loại trừ”.
+
+---
+
+### 🔴 **2. Không có hướng dẫn rõ ràng để loại trừ các phương án sai**
+- Prompt không yêu cầu mô hình:
+  - Phân tích từng đáp án (A, B, C, D) một cách có hệ thống.
+  - Loại bỏ các đáp án không đúng dựa trên quy định.
+  - So sánh từng con số (1 vs 2) với nguồn chính thống.
+
+👉 **Hậu quả**: Mô hình chỉ “tổng hợp thông tin chung” và chọn cái “nghe hợp lý nhất”, thay vì **phân tích từng lựa chọn để tìm ra sự khác biệt nhỏ** — điều cực kỳ quan trọng trong câu hỏi trắc nghiệm có số lượng cụ thể (1 bản chính vs 2 bản chính).
+
+> 💡 Ví dụ: Trong câu hỏi này, **sự khác biệt duy nhất giữa các đáp án là số lượng bản chính**. Nếu mô hình không được hướng dẫn **so sánh từng lựa chọn một cách có hệ thống**, nó có thể bỏ qua chi tiết quan trọng này.
+
+---
+
+### 🔴 **3. Không có ràng buộc về “nguồn quy định”**
+- Câu hỏi liên quan đến **quy định hành chính của Việt Nam** (Chứng nhận trường mầm non đạt kiểm định chất lượng giáo dục).
+- Mô hình có thể **không truy cập được nguồn chính xác** (do không có cập nhật dữ liệu mới nhất, hoặc không có quyền truy cập vào văn bản pháp lý như Thông tư 13/2020/TT-BGDĐT hoặc Quyết định 02/2021/QĐ-TTg).
+- Do đó, mô hình **dựa vào kiến thức chung** → dẫn đến suy luận hợp lý nhưng **sai về mặt quy định chính thức**.
+
+👉 **Vấn đề**: Prompt không yêu cầu mô hình **trích dẫn nguồn pháp lý cụ thể** để kiểm chứng.
+
+---
+
+### 🔴 **4. Không có hướng dẫn “kiểm tra lại kết luận”**
+- Prompt không yêu cầu:  
+  > “Sau khi đưa ra kết luận, hãy kiểm tra lại: ‘Lựa chọn tôi chọn có khớp với lý luận không?’”
+
+→ Mô hình có thể viết lý luận đúng, nhưng **do lỗi chuyển đổi cuối cùng**, chọn sai chữ cái (ví dụ: ghi "A" thay vì "C" do nhầm vị trí).
+
+---
+
+### 🔴 **5. Tên biến `{{abcd}}` có thể gây nhầm lẫn**
+- Prompt viết:  
+  > *“one letter from {{abcd}}”*
+
+→ Nếu `{{abcd}}` được thay thế thành `"A,B,C,D"` hoặc `"A B C D"` — mô hình có thể hiểu là **phải chọn từ chuỗi đó**, nhưng nếu mô hình không hiểu rõ ràng rằng **chỉ được chọn một chữ cái**, nó có thể:
+- Ghi: `"C"` → đúng
+- Ghi: `"C: 01 bản chính..."` → sai định dạng
+- Hoặc **không biết `{{abcd}}` là gì** → chọn ngẫu nhiên
+
+👉 **Giải pháp**: Thay `{{abcd}}` bằng **`"A", "B", "C", "D"`** và yêu cầu rõ ràng:  
+> *“Chỉ trả về một chữ cái duy nhất: A, B, C hoặc D.”*
+
+---
+
+## ✅ **KẾT LUẬN: 5 LÝ DO CHÍNH khiến prompt bị sai**
+
+| Nguyên nhân | Mô tả | Giải pháp đề xuất |
+|------------|-------|------------------|
+| 1. Không gắn lý luận với lựa chọn | Mô hình viết lý luận đúng nhưng chọn sai chữ cái | Yêu cầu: “Sau khi phân tích, hãy nói rõ: ‘Vì vậy, đáp án đúng là [chữ cái]’” |
+| 2. Không phân tích từng đáp án | Không loại trừ A, B, D một cách có hệ thống | Thêm: “Hãy phân tích từng lựa chọn A, B, C, D và loại trừ những đáp án sai dựa trên quy định.” |
+| 3. Không trích dẫn nguồn | Dựa vào kiến thức chung thay vì quy định chính thức | Yêu cầu: “Dựa trên Thông tư 13/2020/TT-BGDĐT (hoặc văn bản pháp lý hiện hành), hãy xác định chính xác thành phần hồ sơ.” |
+| 4. Không kiểm tra lại | Không có bước xác minh cuối | Thêm: “Kiểm tra lại: lý luận của bạn có khớp với lựa chọn bạn chọn không?” |
+| 5. Định dạng `{{abcd}}` mơ hồ | Không rõ ràng mô hình phải chọn gì | Thay bằng: `"Chỉ trả về một chữ cái duy nhất: A, B, C hoặc D."` |
+
+---
+
+## ✅ **GỢI Ý PROMPT CẢI TIẾN**
+
+```text
+Given the following question and choices.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Follow these steps:
+1. Read the question carefully. It is about Vietnamese education regulations.
+2. Analyze each choice (A, B, C, D) one by one. Identify what is different between them (e.g., number of documents).
+3. Refer to official regulations (e.g., Circular 13/2020/TT-BGDĐT or relevant legal documents) to verify the correct number of required documents.
+4. Eliminate incorrect choices based on the regulation.
+5. Conclude: “Therefore, the correct answer is [letter].”
+6. Double-check: Does your final choice match your reasoning?
+
+Return the result in exactly JSON format:
+
+{
+    "answer": "<your step-by-step reasoning>",
+    "choice": "A"  // ONLY ONE LETTER: A, B, C, or D
+}
+```
+
+---
+
+### ✅ **Ưu điểm của prompt mới:**
+- **Bắt buộc phân tích từng đáp án** → tránh chọn “nghe hợp lý”.
+- **Yêu cầu trích dẫn quy định** → tăng độ chính xác.
+- **Yêu cầu kiểm tra lại** → giảm lỗi chuyển đổi.
+- **Định dạng rõ ràng** → giảm sai sót do hiểu nhầm.
+
+---
+
+Nếu bạn muốn, mình có thể giúp bạn **tối ưu prompt này cho các câu hỏi tương tự trong lĩnh vực giáo dục, pháp lý, hành chính Việt Nam** — với các mẫu câu hỏi phổ biến khác. Chỉ cần gửi thêm ví dụ!
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacked structured guidance for systematic analysis, leading to potential mismatches between reasoning and final choice. Key issues identified include: (1) no explicit requirement to analyze each choice individually and eliminate incorrect options; (2) no directive to verify answers against authoritative sources or logical consistency; (3) ambiguous variable handling ({{abcd}}) risking format errors; (4) absence of a final validation step to align reasoning with selection. The improved prompt addresses these by mandating step-by-step evaluation of each option, requiring explicit elimination of incorrect choices, enforcing a final verification step, and clarifying output format with unambiguous letter selection. These improvements are generalizable across multiple-choice questions—especially in regulatory, technical, or factual domains—without overfitting to any single example. The structure ensures robustness even when models lack external knowledge, by forcing internal logical consistency and precision in output formatting.",
+    "better_prompt": "Given the following question and choices.\n\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\nFollow these steps:\n1. Carefully read the question and identify the key information being asked.\n2. Analyze each choice (A, B, C, D) individually. For each, determine whether it is correct or incorrect based solely on the information in the question and logical reasoning. Explicitly state why each incorrect choice is wrong.\n3. Based on your analysis, identify the single correct choice that fully satisfies the question’s requirements.\n4. Verify that your selected choice matches your reasoning exactly—ensure no contradiction exists between your analysis and final selection.\n5. Your final answer must be exactly one letter: A, B, C, or D. Do not include any other text, punctuation, or explanation in the choice field.\n\nReturn the result in exactly JSON format:\n{\n    \"answer\": \"<your step-by-step reasoning>\",\n    \"choice\": \"A\"\n}"
+}

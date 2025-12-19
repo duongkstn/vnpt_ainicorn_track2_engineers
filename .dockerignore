@@ -1,0 +1,5 @@
+create_knowledge_embedding/data_rag_emb_tdtunlp-wikipedia_vi2b.jsonl
+create_knowledge_embedding/data_rag_emb_tdtunlp-wikipedia_vi2c.jsonl
+crawl_knowledge_data/tdtunlp-wikipedia_vi.csv
+crawl_knowledge_data/taidng-UIT-ViQuAD2.0.csv
+faiss_store/

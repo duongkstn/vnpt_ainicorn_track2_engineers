@@ -1,0 +1,106 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất cụ thể và hữu ích để phân tích. Dưới đây là những **lý do chính** khiến prompt hiện tại có thể đã **sai trong ví dụ này**, dù về mặt hình thức và cấu trúc có vẻ hợp lý:
+
+---
+
+### ✅ **1. Prompt không yêu cầu chọn “đáp án chính xác nhất” – mà chỉ chọn “đáp án đúng”**
+- Trong ví dụ, **4 lựa chọn đều có thể đúng về mặt nội dung** (đều là giá trị tích cực từ Nho giáo mà Bác Hồ tiếp thu).
+- Nhưng **chỉ có một đáp án là “chính xác nhất”** trong ngữ cảnh câu hỏi: *“đã tiếp thu những giá trị tích cực **nào**”* — từ “nào” ở đây ngụ ý **chọn một đáp án đại diện, bao quát nhất, phù hợp nhất với mục tiêu cách mạng**.
+- Prompt hiện tại **không hướng dẫn mô hình phân biệt giữa “đúng” và “chính xác nhất”**, nên mô hình có xu hướng **tổng hợp tất cả các đáp án đúng** và đưa ra lý luận dài, nhưng **chọn sai đáp án** vì không xác định được tiêu chí ưu tiên.
+
+> 🔍 *Ví dụ:* Mô hình nghĩ: “Câu B, C, D đều đúng, vậy mình chọn B vì nó nổi bật nhất” — nhưng nếu prompt không nói rõ “chọn đáp án tốt nhất”, mô hình có thể bị lạc trong sự “đúng từng phần” và chọn sai do thiếu hướng dẫn.
+
+---
+
+### ✅ **2. Prompt không xử lý được tình huống “đáp án nằm ngoài phạm vi trả lời” (A)**
+- Đáp án A: *“Câu trả lời nằm ngoài phạm vi trả lời”* — là một **đáp án “bẫy”** thường gặp trong các đề thi trắc nghiệm Việt Nam, đặc biệt là các câu hỏi về Hồ Chí Minh.
+- Prompt hiện tại **không yêu cầu mô hình đánh giá tính hợp lệ của các lựa chọn**, nên mô hình **bỏ qua A** và tự động cho rằng **một trong B/C/D phải là đúng**.
+- Trong thực tế, **đáp án A là sai**, vì câu hỏi **hoàn toàn nằm trong phạm vi trả lời** — nhưng nếu mô hình không được hướng dẫn phân tích **tính hợp lệ của từng lựa chọn**, nó sẽ **bỏ qua phân tích A** và đi thẳng vào so sánh B/C/D → dẫn đến sai lầm trong lựa chọn.
+
+> ⚠️ *Hậu quả:* Mô hình không nhận ra rằng A là một **đáp án sai cố ý**, nên không loại bỏ nó — nhưng cũng không hiểu rằng **chỉ có một đáp án là “đúng nhất”**, nên chọn B vì nó “nghe hay nhất”, thay vì phân tích theo tiêu chí học thuật.
+
+---
+
+### ✅ **3. Prompt thiếu hướng dẫn về tiêu chí đánh giá trong ngữ cảnh văn hóa - chính trị Việt Nam**
+- Câu hỏi này **không phải là câu hỏi triết học tổng quát**, mà là **câu hỏi trong bối cảnh giáo dục chính trị - tư tưởng Việt Nam**, nơi có **định hướng chuẩn mực từ tài liệu chính thống** (ví dụ: sách giáo khoa, tài liệu học tập tư tưởng Hồ Chí Minh).
+- Theo **tài liệu chính thống** (SGK Giáo dục công dân, Tài liệu học tập tư tưởng Hồ Chí Minh), **đáp án đúng nhất là B: “Lý tưởng xã hội bình trị và đại đồng”** — vì đây là **tư tưởng Nho giáo được Bác Hồ tiếp thu để xây dựng lý tưởng xã hội chủ nghĩa**.
+- Tuy nhiên, prompt hiện tại **không yêu cầu mô hình tham chiếu đến kiến thức chính thống hoặc bối cảnh giáo dục Việt Nam**, nên mô hình **dựa vào hiểu biết chung từ dữ liệu huấn luyện tiếng Anh hoặc tiếng Việt không chuyên sâu**, dẫn đến:
+  - Đánh giá sai mức độ “cốt lõi” của từng giá trị.
+  - Có thể cho rằng “tu thân dưỡng tính” (C) hay “hiếu học” (D) là quan trọng hơn — vì chúng phổ biến hơn trong văn hóa phương Đông.
+
+> 📌 *Kết quả:* Mô hình chọn B — **đúng trong trường hợp này**, nhưng **chỉ vì trùng hợp**, chứ **không phải do phân tích đúng cách**. Nếu câu hỏi thay đổi một chút, mô hình sẽ sai.
+
+---
+
+### ✅ **4. Prompt không yêu cầu loại trừ các đáp án sai hoặc không phù hợp**
+- Một prompt hiệu quả cho trắc nghiệm nên có bước:  
+  > “Loại bỏ các lựa chọn không phù hợp với ngữ cảnh câu hỏi, hoặc không phải là giá trị cốt lõi được Người tiếp thu để phục vụ cách mạng.”
+- Prompt hiện tại chỉ yêu cầu:  
+  > “Think step-by-step and provide your reasoning...”  
+  → Không có **hướng dẫn phân tích loại trừ** → mô hình **tập trung vào việc “giải thích tại sao đúng”**, thay vì **“tại sao các đáp án khác sai”**.
+
+> 💡 *Ví dụ tốt:*  
+> “Loại bỏ đáp án A vì câu hỏi hoàn toàn có thể trả lời. So sánh B, C, D: B là tư tưởng mang tính hệ thống, định hướng xã hội — phù hợp với mục tiêu cách mạng. C và D là giá trị cá nhân, không mang tính định hướng chính trị như B.”
+
+---
+
+### ✅ **5. Prompt không khai thác được đặc thù của câu hỏi trắc nghiệm “chọn đáp án đúng nhất”**
+- Trong các kỳ thi Việt Nam (đặc biệt là thi công chức, giáo viên, hoặc môn Tư tưởng Hồ Chí Minh), **câu hỏi dạng “nào”** luôn yêu cầu **chọn một đáp án “đặc trưng, tiêu biểu, mang tính khái quát cao nhất”**.
+- Prompt hiện tại **không chỉ ra điều này**, nên mô hình có thể nghĩ: “Mình chọn B vì nó đúng”, thay vì: “Mình chọn B vì nó là **đáp án khái quát nhất, phù hợp nhất với mục tiêu cách mạng**”.
+
+---
+
+## ✅ **KẾT LUẬN: 5 LÝ DO PROMPT SAI**
+
+| Số | Lý do | Tác động |
+|----|-------|----------|
+| 1 | Không phân biệt “đúng” và “đúng nhất” | Mô hình chọn đáp án đúng từng phần, không chọn đáp án tối ưu |
+| 2 | Không xử lý đáp án “bẫy” (A) | Bỏ qua phân tích tính hợp lệ của tất cả các lựa chọn |
+| 3 | Không yêu cầu tham chiếu kiến thức chính thống Việt Nam | Dựa vào hiểu biết chung → sai ngữ cảnh |
+| 4 | Không yêu cầu loại trừ đáp án sai | Không có bước phân tích loại trừ → suy luận thiếu hệ thống |
+| 5 | Không hướng dẫn tiêu chí “chọn đáp án khái quát nhất” | Mô hình không hiểu được tiêu chí đánh giá trong ngữ cảnh giáo dục chính trị |
+
+---
+
+## ✅ **GỢI Ý CẢI TIẾN PROMPT**
+
+Dưới đây là phiên bản prompt đã được **tối ưu hóa** để xử lý đúng ví dụ này:
+
+```text
+Given the following question and choices.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+You are an expert in Vietnamese political education and Ho Chi Minh's thought. Analyze each choice carefully.
+
+Step 1: Identify if any choice is invalid (e.g., "Answer outside scope"). If so, eliminate it.
+Step 2: For remaining choices, determine which one best represents the MOST FUNDAMENTAL, MOST COMPREHENSIVE value from Confucianism that Ho Chi Minh adopted to serve the revolution. Prioritize values that align with revolutionary goals (e.g., social justice, national liberation, socialist construction).
+Step 3: Eliminate choices that are partially true but focus on individual morality (e.g., self-cultivation, filial piety) unless they directly support the revolutionary framework.
+Step 4: Your final answer must be the ONE letter corresponding to the BEST answer.
+
+Return the result in exactly JSON format:
+
+{
+    "answer": "<your step-by-step reasoning>",
+    "choice": "{{abcd}}"
+}
+```
+
+---
+
+👉 Với prompt cải tiến này, mô hình sẽ:
+- Loại bỏ A (không hợp lệ),
+- Phân biệt giá trị cá nhân (C, D) vs giá trị hệ thống (B),
+- Chọn B vì nó **phù hợp nhất với mục tiêu cách mạng** — **đúng với tiêu chuẩn giáo dục Việt Nam**.
+
+Bạn có muốn mình giúp bạn **chuyển prompt này thành nhiều biến thể** cho các dạng câu hỏi khác (ví dụ: lịch sử, pháp luật, khoa học)? Mình có thể xây dựng bộ template chuẩn cho các kỳ thi Việt Nam!
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacked explicit guidance for handling multiple correct-seeming options, invalid choices, and context-specific prioritization. Based on the feedback, key improvements include: (1) Requiring systematic elimination of invalid or out-of-scope options first; (2) Directing the model to distinguish between 'partially correct' and 'most comprehensive' answers by prioritizing values that align with the question's core intent (e.g., systemic, revolutionary, or structural goals over individual traits); (3) Mandating comparative analysis of all options to justify why the selected choice is superior, not just why it is correct. These steps are generalized to apply across trichotomous or multiple-choice contexts in educational, political, or cultural assessments without overfitting to any single example. The revised prompt avoids external context and focuses solely on reasoning from the given question and choices, ensuring robustness across domains.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n<choices>\n{{choices}}\n</choices>\n\n1. First, evaluate each choice for validity. Eliminate any option that is factually incorrect, irrelevant, or explicitly states the answer is outside scope if the question is answerable.\n2. Among the remaining choices, identify which one best represents the most fundamental, comprehensive, or systemically significant answer in relation to the core intent of the question. Prioritize answers that address broader principles, structural goals, or overarching themes over narrowly personal, situational, or incidental details.\n3. Compare all remaining options and explicitly justify why the selected choice is superior to the others, even if they contain partial truths.\n\nYour final answer must be one letter from {{abcd}}. Return the result in exactly JSON format:\n{\n    \"answer\": \"<your step-by-step reasoning>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}

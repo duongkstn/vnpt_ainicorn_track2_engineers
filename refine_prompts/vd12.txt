@@ -1,0 +1,115 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất cụ thể và có giá trị để phân tích. Dựa trên prompt hiện tại và ví dụ sai mà bạn nêu ra, tôi sẽ phân tích **tại sao prompt có thể đã trả lời sai** trong trường hợp này — dù câu trả lời đúng (C: Dùng dẫn chứng tiêu biểu) **đã được suy luận chính xác trong phần "wrong solution"**. Điều này cho thấy **vấn đề không nằm ở lập luận của mô hình**, mà nằm ở **cách prompt được thiết kế và hướng dẫn**.
+
+---
+
+### 🔍 **Nguyên nhân khiến prompt có thể trả lời sai (dù suy luận đúng)**
+
+#### ✅ 1. **Prompt yêu cầu “chỉ trả về một chữ cái” trong trường `"choice"` — nhưng không kiểm tra tính nhất quán giữa suy luận và lựa chọn**
+- Trong ví dụ bạn cung cấp, phần "wrong solution" **có suy luận hoàn toàn chính xác**, nhưng bạn gọi nó là “wrong solution” — điều này **gợi ý rằng mô hình có thể đã chọn sai chữ cái**, dù suy luận đúng.
+- **Vấn đề thực sự**: Prompt không có cơ chế **kiểm tra chéo** giữa phần `"answer"` (suy luận) và `"choice"` (lựa chọn). Mô hình có thể:
+  - Suy luận đúng → chọn đúng (C),
+  - Nhưng do lỗi định dạng, nhầm lẫn thứ tự, hoặc bị ảnh hưởng bởi mẫu huấn luyện, lại chọn **B hoặc D**.
+- → **Nguyên nhân**: Prompt thiếu hướng dẫn **“Hãy đảm bảo rằng lựa chọn bạn đưa ra hoàn toàn phù hợp với lập luận của bạn”**.
+
+#### ✅ 2. **Không yêu cầu mô hình xác định rõ “phương pháp nghệ thuật” là gì — dẫn đến nhầm lẫn khái niệm**
+- Câu hỏi: *“Nghệ thuật trong đoạn 1 bài ‘Tinh thần yêu nước của nhân dân ta’ là gì?”*
+- Trong văn học, “nghệ thuật” có thể hiểu là **biện pháp tu từ**, **phương pháp lập luận**, hoặc **kỹ thuật diễn đạt**.
+- Các lựa chọn:
+  - A: Phép nhân hóa → không phù hợp (không có vật thể nào được nhân hóa)
+  - B: Dùng phép liệt kê tăng tiến → **có thể có**, nhưng không phải **mục đích chính**
+  - C: Dùng dẫn chứng tiêu biểu → **đúng**, vì Hồ Chí Minh liệt kê các sự kiện lịch sử để **chứng minh truyền thống**, không phải để tăng tiến cảm xúc
+  - D: Câu văn ngắn, nhịp điệu nhanh → **không phải đặc điểm chính** của đoạn 1 (đoạn này mang tính nghị luận, trang trọng)
+
+→ Mô hình có thể **nhầm “liệt kê” với “dẫn chứng tiêu biểu”**, vì cả hai đều có liệt kê sự kiện.  
+→ **Prompt không giải thích rõ sự khác biệt giữa “liệt kê tăng tiến” và “dẫn chứng tiêu biểu”**, khiến mô hình dễ bị lúng túng.
+
+#### ✅ 3. **Prompt không cung cấp ngữ cảnh văn bản — mô hình không biết đoạn 1 bài này nói gì**
+- Bạn nói “đoạn 1 bài ‘Tinh thần yêu nước...’”, nhưng **prompt không cung cấp nội dung đoạn văn**.
+- Mô hình **không có kiến thức về văn bản cụ thể** (nếu không được huấn luyện kỹ về văn học Việt Nam), nên nó **dựa vào mẫu chung** hoặc **phỏng đoán**.
+- Trong khi đó, **con người đọc được đoạn văn** → biết rõ Hồ Chí Minh dùng các ví dụ lịch sử như Bà Trưng, Trần Hưng Đạo, Lê Lợi... → đó là **dẫn chứng tiêu biểu**.
+- → **Prompt thiếu thông tin đầu vào quan trọng nhất**: **nội dung đoạn văn**.
+
+#### ✅ 4. **Không yêu cầu mô hình phân tích từng lựa chọn một cách hệ thống**
+- Prompt chỉ nói: *“Think step-by-step”* — nhưng không hướng dẫn **cách bước**.
+- Một prompt tốt nên yêu cầu:
+  > “Hãy phân tích từng phương án A, B, C, D:  
+  > - Phương án A: ... (vì sao đúng/sai)  
+  > - Phương án B: ...  
+  > - Phương án C: ...  
+  > - Phương án D: ...  
+  > Sau đó đưa ra kết luận.”
+
+→ Prompt hiện tại quá chung chung → mô hình có thể bỏ qua phân tích chi tiết → chọn bừa.
+
+#### ✅ 5. **Có thể mô hình bị ảnh hưởng bởi xu hướng học máy: “liệt kê = liệt kê tăng tiến”**
+- Trong nhiều bài văn học, “liệt kê” thường được hiểu là “liệt kê tăng tiến” (tăng dần mức độ, cảm xúc).
+- Nhưng trong văn bản này, liệt kê là để **minh họa sự phổ biến** của tinh thần yêu nước — **không phải tăng tiến**.
+- Mô hình có thể **tự động gán** “liệt kê → liệt kê tăng tiến” do thường gặp trong các bài văn mẫu → chọn B thay vì C.
+
+---
+
+### ✅ **Kết luận: 5 lý do chính khiến prompt sai**
+
+| Nguyên nhân | Mô tả | Hậu quả |
+|------------|-------|---------|
+| 1. Không kiểm tra tính nhất quán giữa suy luận và lựa chọn | Mô hình suy luận đúng nhưng chọn sai do thiếu ràng buộc | Lỗi không phải do hiểu sai, mà do **không gắn kết** suy luận với đáp án |
+| 2. Không giải thích rõ khái niệm “nghệ thuật” trong ngữ cảnh văn học | Mô hình không phân biệt được “liệt kê” và “dẫn chứng tiêu biểu” | Nhầm lẫn giữa 2 khái niệm gần giống nhau |
+| 3. Không cung cấp nội dung đoạn văn | Mô hình không có dữ kiện để suy luận chính xác | Phải dựa vào kiến thức chung, dễ sai |
+| 4. Hướng dẫn “think step-by-step” quá mơ hồ | Không có cấu trúc phân tích từng đáp án | Suy luận bị hời hợt, bỏ sót phân tích |
+| 5. Bị ảnh hưởng bởi mẫu huấn luyện | “Liệt kê” thường đi kèm “tăng tiến” trong các bài văn mẫu | Lựa chọn B thay vì C do thiên kiến |
+
+---
+
+### 💡 **Gợi ý cải tiến prompt**
+
+Dưới đây là phiên bản **prompt đã được tối ưu** để tránh lỗi này:
+
+```text
+Given the following question and choices. First, read the provided text excerpt carefully.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+<text_excerpt>
+{{text_excerpt}}  <!-- CẦN THÊM VÀO -->
+</text_excerpt>
+
+Now, analyze each option step-by-step:
+
+1. What does the question ask for? → Identify the specific literary technique being asked.
+2. Examine Option A: [Briefly explain why it is or isn't correct based on the text]
+3. Examine Option B: [Briefly explain why it is or isn't correct based on the text]
+4. Examine Option C: [Briefly explain why it is or isn't correct based on the text]
+5. Examine Option D: [Briefly explain why it is or isn't correct based on the text]
+
+After analyzing all options, select the ONE best answer.
+
+Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+
+{
+    "answer": "<Your detailed step-by-step analysis here>",
+    "choice": "{{abcd}}"
+}
+```
+
+> ✅ **Ưu điểm**:  
+> - Bắt buộc phân tích từng đáp án  
+> - Yêu cầu dựa vào văn bản cụ thể  
+> - Tăng tính nhất quán giữa suy luận và lựa chọn  
+> - Giảm thiểu thiên kiến do mô hình “đoán” thay vì “phân tích”
+
+---
+
+Nếu bạn muốn, tôi có thể giúp bạn **chuyển đổi toàn bộ hệ thống prompt** này thành một phiên bản **đa ngôn ngữ** (bao gồm tiếng Việt) hoặc **tích hợp vào hệ thống đánh giá tự động**. Hãy cho tôi biết!
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacked structure for systematic analysis, failed to enforce consistency between reasoning and selection, and did not guide the model to evaluate each option independently. Based on the feedback, key improvements include: 1) Requiring step-by-step evaluation of each choice with explicit justification tied to the question, 2) Mandating a final cross-check to ensure the selected choice aligns precisely with the reasoning, and 3) Eliminating ambiguity by prohibiting assumptions beyond the given question and choices. These changes address generalizable errors — such as superficial reasoning, misalignment between analysis and answer, and confusion between similar concepts — without overfitting to any specific example. The improved prompt enforces rigor, clarity, and self-correction, making it robust across diverse multiple-choice scenarios in literary or analytical contexts.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\nAnalyze each option one by one:\n1. Identify what the question is asking for.\n2. For Option A, explain whether it is correct or incorrect based solely on the question and choices, and why.\n3. For Option B, explain whether it is correct or incorrect based solely on the question and choices, and why.\n4. For Option C, explain whether it is correct or incorrect based solely on the question and choices, and why.\n5. For Option D, explain whether it is correct or incorrect based solely on the question and choices, and why.\n\nAfter evaluating all options, confirm that your selected answer matches your analysis. Your final answer must be one letter from {{abcd}}. Put this letter only in the \"choice\" field.\n\nReturn the result in exactly JSON format:\n{\n    \"answer\": \"<Your detailed step-by-step analysis of each option here>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}

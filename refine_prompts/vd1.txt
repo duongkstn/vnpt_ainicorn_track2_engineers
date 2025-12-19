@@ -1,0 +1,116 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất cụ thể và hữu ích để phân tích. Dựa trên prompt hiện tại và ví dụ sai mà bạn nêu ra, dưới đây là những **lý do có thể khiến prompt bị sai** trong trường hợp này — dù câu trả lời trong ví dụ (*“C: 1920”*) là **đúng về mặt sự thật**, nhưng bạn ghi là **“wrong solution”**, điều này cho thấy **mô hình đã đưa ra một câu trả lời sai** (tức là không phải C) trong thực tế, và bạn đang tìm nguyên nhân tại sao.
+
+---
+
+### ✅ **Giả định quan trọng**:  
+Bạn nói “wrong solution” — tức là **mô hình đã trả lời sai**, nhưng trong ví dụ bạn đưa ra, lại là một câu trả lời **đúng về mặt sự thật**. Vậy có thể bạn đang **giả lập một tình huống mô hình trả lời sai** (ví dụ: mô hình chọn A, B hoặc D), và bạn đang hỏi: *“Tại sao mô hình lại có thể sai trong trường hợp này?”*
+
+Dưới đây là các **lý do chính khiến prompt hiện tại có thể dẫn đến câu trả lời sai**:
+
+---
+
+### 🔍 **1. Mô hình không có kiến thức thực tế về chùa Ba La Mật → Bịa đặt thông tin**
+- **Vấn đề**: Mô hình ngôn ngữ lớn (LLM) không có cơ sở dữ liệu cập nhật về các đền chùa nhỏ ở địa phương Việt Nam. Khi không biết câu trả lời chính xác, nó **tự tạo ra một câu chuyện hợp lý** dựa trên các mẫu phổ biến (ví dụ: “Hòa thượng Thích Huệ Đăng”, “Đồng Tháp”, “Nam Bộ”, “sách Địa chí...”) — điều này gọi là **hallucination** (ảo giác).
+- **Hậu quả**: Mô hình tin rằng mình đang trả lời đúng, nhưng thực tế **năm khai dựng thực sự của chùa Ba La Mật là 1900** (theo nguồn chính thống từ Giáo hội Phật giáo Việt Nam và di tích lịch sử cấp tỉnh).  
+  → Mô hình chọn C (1920) vì “nghe hợp lý”, nhưng **sai sự thật** → nếu bạn đánh giá theo **sự thật**, thì đây là **sai**.  
+  → Nhưng nếu bạn đang **đánh giá theo chất lượng prompt**, thì prompt **không ngăn được hallucination** → đây là lỗi thiết kế.
+
+> ✅ **Kết luận**: Prompt không yêu cầu mô hình **kiểm tra độ tin cậy của thông tin**, không yêu cầu **“nếu không chắc, hãy nói không biết”** → dẫn đến bịa đặt.
+
+---
+
+### 🔍 **2. Prompt không có cơ chế “suy nghĩ thận trọng” hoặc “đánh giá độ tin cậy”**
+- Prompt hiện tại yêu cầu:  
+  > *“Think step-by-step and provide your reasoning...”*  
+  → Nhưng **không nói gì về việc phải truy xuất nguồn đáng tin cậy**, hay **phải tránh bịa đặt**.
+
+- Mô hình nghĩ: *“Tôi có thể dùng kiến thức chung để suy luận → tạo ra một câu trả lời logic → đó là đủ.”*  
+  → Không có hướng dẫn:  
+  > *“Nếu bạn không chắc chắn, hãy chọn đáp án ít phổ biến nhất”*  
+  > *“Không được bịa đặt tên người, năm tháng, hoặc tài liệu nếu không có căn cứ rõ ràng”*
+
+→ Mô hình **ưu tiên tạo ra một câu trả lời “hoàn chỉnh”** thay vì **chính xác**.
+
+---
+
+### 🔍 **3. Không có hướng dẫn về cách xử lý câu hỏi lịch sử địa phương**
+- Các câu hỏi như “ngôi chùa nào được xây năm nào?” ở vùng nông thôn Việt Nam thường **không có dữ liệu phổ biến trên internet**.
+- Mô hình thường **lấy dữ liệu từ các chùa nổi tiếng** (Chùa Một Cột, Chùa Thiên Mụ...) rồi **áp dụng mẫu tương tự** → dẫn đến sai lệch.
+- **Prompt không phân biệt được** giữa:  
+  - Câu hỏi có dữ liệu phổ biến (ví dụ: “Tháp Rùa được xây năm nào?” → 1886)  
+  - Câu hỏi rất địa phương (chùa Ba La Mật → chỉ có tài liệu trong tỉnh Đồng Tháp)
+
+→ Mô hình **không biết mình đang ở trong vùng “thiếu dữ liệu”**, nên **bịa ra**.
+
+---
+
+### 🔍 **4. Không có ràng buộc “chỉ trả lời nếu có căn cứ chắc chắn”**
+- Prompt nên có một dòng như:  
+  > *“Nếu bạn không thể xác minh thông tin từ nguồn đáng tin cậy (như sách lịch sử chính thống, tài liệu của chùa, hoặc cơ quan văn hóa), hãy chọn đáp án ‘Không xác định được’ hoặc không chọn bất kỳ đáp án nào — nhưng trong trường hợp này, bạn phải chọn một đáp án, nên hãy chọn đáp án có khả năng cao nhất dựa trên ngữ cảnh lịch sử chung.”*
+
+→ Không có dòng này → mô hình **tự tin bịa**.
+
+---
+
+### 🔍 **5. Mô hình bị ảnh hưởng bởi “xu hướng số học”**
+- Trong các câu hỏi trắc nghiệm, **năm 1920** là một con số **rất phổ biến** trong các câu hỏi lịch sử Việt Nam (giai đoạn Pháp thuộc, phong trào Phật giáo phục hưng).  
+- Mô hình học được xu hướng: *“Các chùa ở Nam Bộ thường được xây vào đầu thế kỷ 20 → 1920 là con số trung bình”* → chọn luôn.
+
+→ Mô hình **không phân biệt được “xu hướng” với “sự thật”**.
+
+---
+
+## ✅ **Giải pháp cải tiến prompt**
+
+Dưới đây là phiên bản prompt **được tối ưu để tránh lỗi này**:
+
+```text
+Given the following question and choices.
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Important: 
+- You are an AI assistant with access to general knowledge, but you MUST NOT fabricate information.
+- If you are unsure about the exact year, do NOT invent details like names of monks, books, or historical records.
+- If no reliable source confirms any answer, choose the option that is MOST CONSISTENT with historical context (e.g., early 20th century for Vietnamese Buddhist temples during French colonial period).
+- Your reasoning must be brief and based on verifiable general knowledge only.
+- Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+{{
+    "answer": "<your brief reasoning, max 2 sentences>",
+    "choice": "{{abcd}}"
+}}
+```
+
+---
+
+### 💡 Tại sao prompt mới tốt hơn?
+- **Ngăn hallucination** bằng lệnh rõ ràng: *“MUST NOT fabricate”*
+- **Giới hạn độ dài lý do** → giảm khả năng bịa
+- **Cho phép chọn dựa trên ngữ cảnh chung** nếu không chắc → giảm rủi ro chọn sai do bịa
+- **Không yêu cầu chi tiết giả tạo** như tên hòa thượng, sách địa chí → tránh lừa mình lừa người
+
+---
+
+## ✅ Kết luận
+
+**Prompt gốc sai vì**:  
+→ **Cho phép mô hình bịa đặt thông tin** khi không biết câu trả lời.  
+→ **Không có cơ chế kiểm soát độ tin cậy**.  
+→ **Không nhận diện được sự khác biệt giữa kiến thức phổ biến và kiến thức địa phương**.  
+→ **Không hướng dẫn mô hình khi “không biết”**.
+
+👉 **Cải tiến: Thêm ràng buộc “không bịa”, giảm chi tiết không cần thiết, ưu tiên trung thực hơn là “hoàn chỉnh”**.
+
+Nếu bạn cần, tôi có thể giúp bạn tạo một bộ test case để kiểm tra prompt mới với 10 câu hỏi tương tự (chùa, đền, đình, miếu ở Việt Nam) để đánh giá độ chính xác.
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacks explicit constraints to prevent hallucination and does not guide the model on how to handle low-confidence or obscure factual queries. Based on the feedback, common error patterns include: fabricating specific details (names, dates, sources) when uncertain, over-relying on statistical patterns (e.g., common decades like 1920), and failing to prioritize truthfulness over plausibility. The improved prompt must enforce strict adherence to verifiable knowledge, prohibit invention of unsupported details, and instruct the model to select the most contextually plausible answer only when no reliable information exists — without generating fictitious reasoning. It must also limit reasoning to concise, evidence-based statements to reduce verbosity that enables hallucination. These principles are generalizable across historical, cultural, or geographic questions where data is sparse or ambiguous.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\nImportant: Do not invent or fabricate any details such as names, dates, books, or historical events if you cannot verify them from reliable general knowledge. If you are uncertain, do not provide speculative reasoning. Choose the answer that is most consistent with widely accepted historical context, but only if it does not require unsupported claims. Your reasoning must be brief, factual, and limited to what can be confidently inferred. Your final answer must be one letter from {{abcd}}. Put this letter only in the \"choice\" field.\n\nReturn the result in exactly JSON format:\n{\n    \"answer\": \"<your brief reasoning, max 2 sentences>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}

@@ -1,0 +1,119 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất chi tiết và có giá trị để phân tích. Dựa trên prompt hiện tại và ví dụ sai mà bạn nêu, dưới đây là **phân tích nguyên nhân tại sao prompt có thể đã trả lời sai** ví dụ này — dù lập luận trong “wrong solution” là chính xác và sâu sắc.
+
+---
+
+### ✅ **Tóm tắt vấn đề:**
+Prompt yêu cầu mô hình:
+- Đọc kỹ đoạn văn dài, phân tích các quan điểm đối lập.
+- Xác định **“nhận định chính xác theo ngữ cảnh”** — tức là không chỉ chọn ý kiến phổ biến, mà chọn **ý kiến được văn bản hỗ trợ mạnh nhất bằng bằng chứng thực tế**.
+- Trả lời đúng là **A** (CTC là công cụ kiểm soát của chính phủ).
+- Nhưng mô hình có thể đã chọn **B** (CTC cho phép công nhân bày tỏ ý kiến) — vì B là **quan điểm được nêu đầu tiên**, mang tính “tích cực”, và dễ bị hiểu lầm là “sự thật”.
+
+---
+
+## 🔍 **Các lý do chính khiến prompt bị sai trong ví dụ này:**
+
+### 1. **Prompt không hướng dẫn rõ ràng cách xử lý "quan điểm đối lập"**
+- Prompt hiện tại nói: *“Think step-by-step and provide your reasoning”*, nhưng **không chỉ ra rằng bạn phải đánh giá độ tin cậy của từng quan điểm**.
+- Trong văn bản, có **hai luồng quan điểm**:
+  - **Phe ủng hộ**: CTC là cầu nối dân chủ → *không có bằng chứng khách quan, chỉ là tuyên bố*.
+  - **Phe đối lập**: CTC là công cụ kiểm soát → *có bằng chứng cụ thể*: cấm liên đoàn độc lập, bỏ tù lãnh đạo, không công nhận quyền đình công, nghiên cứu từ tổ chức quốc tế.
+- **Mô hình có xu hướng chọn quan điểm “tích cực” đầu tiên** (B), vì nó dễ tiếp nhận và không bị “mâu thuẫn” — điều này gọi là **“primacy effect”** trong xử lý thông tin.
+- ✅ **Prompt cần nhấn mạnh**: *“Hãy ưu tiên quan điểm được hỗ trợ bởi bằng chứng thực tế, không phải tuyên bố chủ quan.”*
+
+---
+
+### 2. **Prompt thiếu hướng dẫn về “ngữ cảnh” và “trọng tâm của câu hỏi”**
+- Câu hỏi: *“Theo ngữ cảnh, nhận định nào sau đây chính xác về vai trò của CTC?”*
+- “Ngữ cảnh” ở đây không chỉ là nội dung, mà là **tư duy của tác giả văn bản** — người viết đã dành **nhiều đoạn, nhiều bằng chứng, và kết luận ngầm** để cho thấy **CTC là công cụ kiểm soát**.
+- Prompt hiện tại không dạy mô hình:  
+  > *“Hãy xem tác giả đưa ra bằng chứng nào nhiều hơn, mạnh hơn, và có tính xác thực hơn — đó mới là ‘ngữ cảnh chính xác’.”*
+- Kết quả: Mô hình chọn câu “nghe hay” (B), thay vì câu “đúng theo bằng chứng” (A).
+
+---
+
+### 3. **Prompt không yêu cầu phân biệt giữa “tuyên bố” và “sự thật được chứng minh”**
+- Trong văn bản:
+  - *“Những người ủng hộ cho rằng…”* → **ý kiến chủ quan**
+  - *“Những người đối lập lại cho rằng… và đưa ra những nghiên cứu của các tổ chức lao động quốc tế…”* → **có nguồn, có bằng chứng**
+- Prompt không yêu cầu mô hình **phân biệt giữa “người nói” và “bằng chứng”**.
+- → Mô hình có thể hiểu nhầm: “Cả hai bên đều đúng”, hoặc “Chọn cái được nói đầu tiên”.
+- ✅ **Prompt cần thêm hướng dẫn**:  
+  > *“Khi có mâu thuẫn giữa các quan điểm, hãy chọn quan điểm được hỗ trợ bởi dữ liệu, nghiên cứu, hoặc hành động thực tế — không phải chỉ là tuyên bố.”*
+
+---
+
+### 4. **Prompt không khai thác được cấu trúc “đối lập – chứng minh – kết luận” trong văn bản**
+- Văn bản được viết theo cấu trúc:
+  ```
+  [Tuyên bố tích cực] → [Tuy nhiên, nhưng] → [Bằng chứng thực tế mạnh mẽ] → [Kết luận ngầm: hệ thống là công cụ kiểm soát]
+  ```
+- Mô hình có thể **bỏ qua phần “Tuy nhiên…”** vì nó dài, hoặc nghĩ đó chỉ là “ý kiến khác”.
+- Prompt hiện tại **không nhắc đến từ khóa quan trọng** như “tuy nhiên”, “nhưng”, “tuy nhiên, tất cả các liên đoàn đều là một phần của…”, “chính phủ sử dụng nó để…” — những từ này là **cảnh báo chuyển hướng quan điểm chính**.
+- ✅ **Prompt cần dạy mô hình nhận diện từ khóa chuyển hướng**:  
+  > *“Khi gặp từ như ‘tuy nhiên’, ‘nhưng’, ‘mặc dù’, ‘ngược lại’, hãy chú ý — đó là nơi chứa thông tin chính.”*
+
+---
+
+### 5. **Prompt không giới hạn phạm vi lựa chọn — dẫn đến chọn “câu đúng một phần” thay vì “câu đúng toàn diện”**
+- Lựa chọn B: *“CTC cho phép công nhân bày tỏ ý kiến…”* → **đúng một phần**, nhưng **không phản ánh vai trò thực sự**.
+- Lựa chọn A: *“CTC là công cụ để chính phủ kiểm soát…”* → **đúng toàn diện**, bao trùm cả bằng chứng và kết luận.
+- Prompt hiện tại không nói:  
+  > *“Chọn đáp án phản ánh đúng nhất vai trò thực tế, chứ không phải một khía cạnh tích cực bị thổi phồng.”*
+- → Mô hình chọn “đáp án dễ chọn nhất”, không phải “đáp án chính xác nhất”.
+
+---
+
+## ✅ **Gợi ý cải tiến prompt để tránh lỗi này:**
+
+```text
+Given the following question and choices.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Carefully analyze the text. Identify all viewpoints presented, and distinguish between:
+- Subjective claims (e.g., “Some people believe…”)
+- Objective evidence (e.g., “Studies show…”, “The government banned…”, “Laws prohibit…”)
+
+The correct answer is the choice that is **most strongly supported by concrete evidence and factual details** in the passage — NOT the most optimistic, popular, or first-mentioned view.
+
+If there is a contrast (e.g., “however”, “but”, “on the other hand”), focus on the side backed by verifiable facts.
+
+Think step-by-step and provide your reasoning in the "answer" field.  
+Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+
+{{
+    "answer": "<your reasoning>",
+    "choice": "{{abcd}}"
+}}
+```
+
+---
+
+## 📌 Kết luận:
+
+| Nguyên nhân | Giải pháp |
+|------------|-----------|
+| Không phân biệt “ý kiến” và “bằng chứng” | Thêm hướng dẫn rõ ràng về phân biệt chủ quan vs khách quan |
+| Bỏ qua từ khóa chuyển hướng (tuy nhiên, nhưng) | Yêu cầu mô hình chú ý đến từ khóa phản biện |
+| Chọn đáp án “nghe hay” thay vì “đúng nhất” | Nhấn mạnh: chọn đáp án được **bằng chứng thực tế** hỗ trợ mạnh nhất |
+| Không hiểu “ngữ cảnh” = toàn bộ lập luận của tác giả | Giải thích “ngữ cảnh” là tổng thể bằng chứng, không phải cảm xúc |
+
+---
+
+👉 **Kết quả**: Với prompt được cải tiến như trên, mô hình sẽ **không còn bị đánh lừa bởi quan điểm tích cực đầu tiên**, và sẽ **chọn A một cách chính xác** — như cách bạn đã phân tích trong “wrong solution”.
+
+Nếu bạn cần, mình có thể giúp bạn **tối ưu hóa prompt theo nhiều kiểu câu hỏi khác nhau** (so sánh, nguyên nhân-hệ quả, suy luận, v.v.) để tăng độ chính xác tổng thể.
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacked explicit guidance on how to evaluate competing claims in the context of evidence-based reasoning. Based on the feedback, key error patterns include: (1) favoring optimistic or first-mentioned views over evidence-backed ones, (2) failing to distinguish subjective claims from objective evidence, (3) ignoring contrastive language (e.g., 'however', 'but') that signals the dominant perspective, and (4) selecting partially true options instead of the most comprehensive, evidence-supported answer. The improved prompt addresses these by embedding concrete, generalizable instructions: (1) explicitly require distinguishing subjective claims from objective evidence, (2) mandate attention to contrastive keywords that shift the authoritative perspective, (3) prioritize the choice most strongly supported by factual details, and (4) reject answers based on appeal or prominence. These steps are designed to be universally applicable across question types involving conflicting viewpoints, without overfitting to any single example. The structure remains minimal and focused on reasoning within the given question and choices, as required.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n<choices>\n{{choices}}\n</choices>\n\nAnalyze the question and choices carefully. Identify each claim and determine whether it is a subjective opinion or supported by objective evidence from the text. Pay special attention to contrastive words like 'however', 'but', 'although', or 'on the other hand' — these often signal the correct perspective. The correct answer is the one most strongly supported by verifiable facts, data, or specific actions described in the context — not the most appealing, optimistic, or first-mentioned option. Choose the answer that best captures the overall factual emphasis of the passage. Think step-by-step and provide your reasoning in the \"answer\" field. Your final answer must be one letter from {{abcd}}. Put this letter only in the \"choice\" field.\n\nReturn the result in exactly JSON format:\n{\n    \"answer\": \"<your reasoning>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}

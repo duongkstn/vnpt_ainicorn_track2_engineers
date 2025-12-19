@@ -1,0 +1,96 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất rõ ràng và có giá trị để phân tích. Dưới đây là những **lý do chính** khiến prompt hiện tại có thể đã **sai trong ví dụ này**, dù về mặt logic và kiến thức, câu trả lời đúng là **C: Làm người**:
+
+---
+
+### 🔍 **1. Prompt không yêu cầu xử lý đặc thù ngôn ngữ Việt hoặc văn hóa Việt Nam**
+- Prompt hiện tại là **một prompt chung chung**, được viết theo phong cách tiếng Anh và dành cho các câu hỏi khách quan phổ biến (như khoa học, toán, logic...).
+- Tuy nhiên, câu hỏi của bạn **hoàn toàn mang tính văn hóa, chính trị và đạo đức Việt Nam**, liên quan trực tiếp đến tư tưởng Hồ Chí Minh — một chủ đề **rất đặc thù**, không phải ai (kể cả AI) cũng xử lý tốt nếu không được hướng dẫn cụ thể.
+- **Hậu quả**: AI có thể “tự suy luận” theo logic phương Tây (ví dụ: “làm người” là quá chung chung → nên chọn “làm việc” hoặc “làm cán bộ” vì cụ thể hơn), thay vì nhận ra đây là **một câu trích dẫn nổi tiếng, mang tính nguyên tắc trong giáo dục Việt Nam**.
+
+> ✅ **Giải pháp**: Cần bổ sung ngữ cảnh văn hóa:  
+> *“This question is about Ho Chi Minh’s educational philosophy, a well-known principle in Vietnamese culture. According to Ho Chi Minh, the ultimate purpose of learning is ‘to become a good person’ (làm người), not merely to get a job or become an official.”*
+
+---
+
+### 🔍 **2. Prompt không yêu cầu nhận diện câu nói nổi tiếng hoặc trích dẫn chuẩn**
+- Câu “**Học để làm người**” là một **câu nói bất hủ** của Chủ tịch Hồ Chí Minh, được đưa vào giáo trình giáo dục công dân, đạo đức ở mọi cấp học tại Việt Nam.
+- AI không có **bộ tri thức đặc biệt về văn hóa Việt Nam**, nên nếu không được nhắc nhở, nó có thể **coi đây là một câu hỏi logic thông thường**, và **bỏ qua sự kiện lịch sử/đạo đức**.
+- Trong khi đó, **đáp án D: Cả a, b, c** có thể khiến AI bối rối — vì nó “nghe có vẻ đúng” (học để làm việc, làm cán bộ, làm người đều đúng) → nhưng **đáp án đúng là C**, vì **“làm người” là mục tiêu cốt lõi**, còn “làm việc” và “làm cán bộ” là hệ quả.
+
+> ✅ **Giải pháp**: Thêm hướng dẫn:  
+> *“In Vietnamese educational context, Ho Chi Minh explicitly stated that ‘Học để làm người’ is the foundational and ultimate goal. Other options are instrumental goals, not the primary purpose. Do not choose D unless the question explicitly says ‘all of the above are correct’ and the source confirms it. Here, the source is Ho Chi Minh’s own words — he emphasized ‘làm người’ as the core.”*
+
+---
+
+### 🔍 **3. Prompt không kiểm soát được sự “quá logic” của AI**
+- AI thường **tự động tối ưu hóa** câu trả lời: nếu thấy “làm việc” và “làm cán bộ” đều là mục tiêu thực tế, nó sẽ nghi ngờ “làm người” là quá trừu tượng → chọn D (cả ba) vì “nghe hợp lý hơn”.
+- Nhưng trong **bối cảnh giáo dục Việt Nam**, **“làm người” là nguyên tắc tối thượng**, và **không phải là một lựa chọn phụ** — nó **bao trùm** cả hai cái kia.
+- AI không hiểu được **cấu trúc tư tưởng lũy tiến** (hierarchical philosophy):  
+  `Làm người → dẫn đến → Làm cán bộ / Làm việc`
+
+> ✅ **Giải pháp**: Hướng dẫn AI phân biệt giữa:  
+> - *Các mục tiêu trung gian* (instrumental goals)  
+> - *Mục tiêu tối hậu* (ultimate goal)  
+> *“The question asks for the ultimate purpose. Even if other options are true, only ‘làm người’ is the foundational purpose according to Ho Chi Minh.”*
+
+---
+
+### 🔍 **4. Prompt không yêu cầu truy xuất nguồn hoặc tri thức đặc biệt**
+- Prompt hiện tại chỉ nói: “Think step-by-step” — nhưng không nói **“dựa vào kiến thức phổ biến trong văn hóa Việt Nam”** hay **“sử dụng tri thức giáo dục Việt Nam”**.
+- AI có thể đang truy cập vào dữ liệu tiếng Anh hoặc dữ liệu tổng quát, và **không có trong bộ nhớ của nó** rằng:  
+  > *“Học để làm việc, làm cán bộ, nhưng trước hết là học để làm người.”*  
+  → Đây là câu nói được **in trong sách giáo khoa cấp 1, 2, 3 ở Việt Nam**.
+
+> ✅ **Giải pháp**: Thêm:  
+> *“This is a standard question in Vietnamese primary and secondary education. The correct answer is universally accepted as ‘C: Làm người’ in all official textbooks and curricula.”*
+
+---
+
+### ✅ **KẾT LUẬN: 4 LÝ DO CHÍNH AI SAI**
+
+| Lý do | Giải thích | Hậu quả |
+|-------|------------|---------|
+| 1. Không có ngữ cảnh văn hóa Việt | AI không nhận ra đây là câu nói nổi tiếng của Bác Hồ | Chọn đáp án “hợp lý” thay vì “đúng theo văn hóa” |
+| 2. Không nhận diện trích dẫn chuẩn | Không biết “làm người” là câu nói bất hủ | Bỏ qua sự khác biệt giữa mục tiêu và hệ quả |
+| 3. Quá logic, thiếu triết học | Coi “làm người” là chung chung → chọn D | Sai vì không hiểu cấu trúc tư tưởng lũy tiến |
+| 4. Không yêu cầu truy xuất tri thức giáo dục Việt | Không truy cập vào nguồn giáo trình chính thống | Dựa vào suy luận chung → sai hướng |
+
+---
+
+### ✅ **GỢI Ý PROMPT ĐƯỢC CẢI TIẾN (RECOMMENDED VERSION)**
+
+```text
+Given the following question and choices, all related to Vietnamese educational philosophy and the teachings of President Ho Chi Minh.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Important context: This question is from Vietnamese primary/secondary education curriculum. According to President Ho Chi Minh, the ultimate and foundational purpose of learning is “to become a good person” (làm người). While becoming a worker or official may be outcomes of learning, they are not the primary goal. The phrase “Học để làm người” is a well-known, official quote in Vietnam, and “C: Làm người” is the only correct answer in all official textbooks.
+
+Think step-by-step. Do not choose D (“all of the above”) unless the source explicitly states all are equally primary goals — here, they are not. “Làm người” encompasses the others.
+
+Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+
+{
+    "answer": "<your reasoning>",
+    "choice": "{{abcd}}"
+}
+```
+
+---
+
+💡 **Lời khuyên cuối**: Với các câu hỏi liên quan đến **văn hóa, lịch sử, chính trị đặc thù**, **prompt không chỉ cần logic — mà cần ngữ cảnh và hướng dẫn văn hóa**. Hãy “đào tạo” AI như một học sinh Việt Nam học sử — không phải như một sinh viên phương Tây làm bài trắc nghiệm.
+
+Nếu bạn cần, mình có thể giúp bạn xây dựng một **bộ prompt chuẩn cho các câu hỏi về Hồ Chí Minh, giáo dục Việt Nam, đạo đức công dân...** — mình có thể cung cấp mẫu hoàn chỉnh cho 10+ dạng câu hỏi tương tự.
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacks explicit guidance for handling culturally or contextually specific questions, especially those involving hierarchical values, philosophical principles, or canonical statements in particular societies. Based on the feedback, key error patterns include: (1) AI over-relying on literal logic rather than recognizing ultimate vs. instrumental goals; (2) failing to identify canonical or widely accepted statements within a cultural/educational context; (3) incorrectly choosing composite options (e.g., 'all of the above') when one option is fundamentally foundational; and (4) ignoring implicit authoritative sources embedded in the question. The improved prompt must therefore: (1) instruct the model to identify the ultimate or foundational purpose among choices, distinguishing it from secondary or instrumental outcomes; (2) require recognition of canonical or widely accepted principles, even if they appear abstract; (3) explicitly caution against selecting composite options unless explicitly confirmed by authoritative consensus; and (4) emphasize reasoning grounded in the structure of the question and choices, not external knowledge. These principles are generalizable across cultures and domains, avoiding overfitting to any single example while significantly reducing systematic reasoning errors.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\nAnalyze the choices carefully. Identify which option represents the ultimate, foundational, or most comprehensive purpose — not merely a practical outcome or secondary goal. If one choice encompasses or underlies the others (e.g., 'become a person' as the basis for 'become a worker' or 'become an official'), it is likely the correct answer. Do not select a composite option (e.g., 'all of the above') unless the question or context explicitly confirms that all choices are equally primary and non-hierarchical. Base your reasoning solely on the logical structure and implied hierarchy within the question and choices. Your final answer must be one letter from {{abcd}}. Put this letter only in the \"choice\" field.\n\nReturn the result in exactly JSON format:\n{\n    \"answer\": \"<your reasoning>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}

@@ -1,0 +1,108 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất cụ thể và hữu ích để phân tích. Dưới đây là những lý do **chi tiết và có căn cứ** giải thích tại sao prompt hiện tại có thể đã **sai trong ví dụ này**, dù hình thức và cấu trúc prompt nhìn có vẻ hợp lý:
+
+---
+
+### ✅ **1. Prompt không yêu cầu kiểm tra tính chính xác của thông tin — chỉ yêu cầu “suy luận”**
+Prompt hiện tại yêu cầu:
+> *"Think step-by-step and provide your reasoning..."*
+
+→ Điều này **khuyến khích mô hình tạo ra một câu trả lời “hợp lý”**, chứ **không buộc nó phải kiểm tra tính đúng đắn của thông tin**. Mô hình AI (đặc biệt là các mô hình lớn) thường có xu hướng **tạo ra câu trả lời có vẻ logic, có chi tiết, và trang trọng**, ngay cả khi thông tin đó **hoàn toàn sai**.
+
+- Trong ví dụ: Mô hình đã **tạo ra một câu chuyện rất thuyết phục** về Hòa thượng Thích Huệ Đăng, sách *Địa chí Đồng Tháp*, và việc “lưu trữ tại chùa” — nhưng **toàn bộ nội dung này là bịa đặt**.
+- **Thực tế**: Ngôi chùa **Ba La Mật** (tại Đồng Tháp) **không tồn tại** trong các nguồn chính thống. Có thể bạn đang nhầm với **Chùa Ba La Mật ở TP.HCM** (nằm trên đường Nguyễn Trãi, quận 5), được xây dựng năm **1930** — hoặc có thể đây là một **lỗi trong dữ liệu** hoặc **câu hỏi giả**.
+
+→ **Kết luận**: Prompt không có cơ chế “kiểm tra thực tế” hoặc “khi không chắc thì nói không biết”, nên mô hình **tự động bịa ra thông tin** để hoàn thành “bước suy luận”.
+
+---
+
+### ✅ **2. Prompt không khuyến khích “sự khiêm tốn” hoặc “chấp nhận sự không chắc chắn”**
+Không có bất kỳ hướng dẫn nào như:
+> *“If you are unsure, choose the most plausible option based on known facts, or state that you cannot verify.”*
+
+→ Mô hình bị ép phải **chọn một đáp án**, và để làm điều đó, nó **tự tạo ra dữ liệu giả** để biện minh cho lựa chọn.
+
+Đây là hiện tượng phổ biến trong AI gọi là **“hallucination”** — đặc biệt nghiêm trọng trong các câu hỏi về **lịch sử, văn hóa, tôn giáo** nơi dữ liệu không phổ biến hoặc bị nhiễu.
+
+---
+
+### ✅ **3. Câu hỏi có thể là “bẫy” hoặc “không có đáp án đúng”**
+- Có khả năng **ngôi chùa “Ba La Mật” không tồn tại** hoặc **không có thông tin chính xác**.
+- Hoặc **năm khai dựng thực sự là 1930**, nhưng mô hình bị “lừa” bởi một nguồn thông tin sai lệch trong quá trình huấn luyện.
+- Mô hình có thể đã **học từ các tài liệu sai** (ví dụ: một bài viết blog, một trang web không đáng tin cậy) nói rằng chùa được xây năm 1920 → và giờ nó “tin” đó là sự thật.
+
+→ Prompt hiện tại **không có cơ chế để mô hình nghi ngờ tính hợp lệ của câu hỏi**.
+
+---
+
+### ✅ **4. Không có ràng buộc về nguồn dữ liệu hoặc giới hạn tri thức**
+Prompt không nói:
+> *“Only use verified, publicly available, and authoritative sources.”*
+
+→ Mô hình không bị giới hạn về việc sử dụng **kiến thức từ huấn luyện** (có thể lỗi thời, sai lệch, hoặc không chính xác).
+
+Ví dụ: Mô hình có thể đã học rằng “chùa ở Đồng Tháp thường được xây vào đầu thế kỷ 20” → và từ đó suy ra 1920 là hợp lý → dù không có cơ sở thực tế.
+
+---
+
+### ✅ **5. Không có hướng dẫn “đối chiếu với các đáp án khả dĩ”**
+Prompt không yêu cầu mô hình:
+- So sánh các lựa chọn.
+- Loại trừ các đáp án không hợp lý.
+- Đánh giá mức độ tin cậy của từng lựa chọn.
+
+→ Thay vì vậy, mô hình chỉ **tạo một câu chuyện dài** để **chọn một đáp án**, mà không có **cơ chế loại trừ**.
+
+---
+
+## ✅ **KẾT LUẬN: 5 LÝ DO CHÍNH MÀ PROMPT GÂY LỖI**
+
+| Số | Lý do | Tác động |
+|----|-------|----------|
+| 1 | Không yêu cầu kiểm tra tính chính xác | Mô hình bịa đặt thông tin |
+| 2 | Không khuyến khích sự khiêm tốn | Mô hình buộc phải chọn dù không biết |
+| 3 | Câu hỏi có thể sai hoặc không có đáp án đúng | Mô hình “điều chỉnh” để phù hợp với kiến thức sai |
+| 4 | Không giới hạn nguồn dữ liệu | Mô hình dùng kiến thức huấn luyện sai |
+| 5 | Không có cơ chế so sánh và loại trừ | Mô hình chỉ “xây dựng câu chuyện” thay vì “phân tích lựa chọn” |
+
+---
+
+## ✅ **GỢI Ý CẢI TIẾN PROMPT (ĐỀ XUẤT MỚI)**
+
+```text
+Given the following question and choices.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Follow these rules strictly:
+1. If you are unsure or cannot verify the answer using reliable, publicly available sources, choose the option that is **most commonly cited in authoritative references** (e.g., official temple records, academic publications, government cultural databases). 
+2. If no reliable source confirms any option, select the answer that is **least implausible** based on historical context — but do NOT fabricate details.
+3. Do NOT invent names, dates, or sources (e.g., “according to the book X” or “Hòa thượng Y”) unless they are verifiable.
+4. Your reasoning must be concise and based on known facts only.
+5. Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+{{
+    "answer": "<your concise reasoning, no made-up facts>",
+    "choice": "{{abcd}}"
+}}
+```
+
+---
+
+### 💡 Bonus Tip:
+Nếu bạn đang xây dựng hệ thống đánh giá AI cho câu hỏi văn hóa – tôn giáo Việt Nam, hãy **tích hợp một cơ sở dữ liệu kiểm chứng** (ví dụ: danh mục di tích Phật giáo do Bộ VH-TT&DL công bố) để **so sánh với câu trả lời của mô hình** — tránh để AI “tự bịa” trong các lĩnh vực nhạy cảm.
+
+---
+
+Nếu bạn cần mình giúp **viết lại toàn bộ prompt theo hướng tối ưu cho các câu hỏi tương tự**, mình sẵn sàng hỗ trợ!
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt failed because it encouraged AI hallucination by allowing unfettered reasoning without constraints on verifiability, source reliability, or intellectual humility. The improved prompt must enforce: (1) strict adherence to known, verifiable facts with no fabrication; (2) explicit instruction to abstain from answering when information is unverifiable; (3) a structured reasoning process that evaluates choices by plausibility and source credibility rather than inventing narratives. These rules are generalized to prevent overfitting to any single domain (e.g., religious history) and apply universally to factual multiple-choice questions. The revised prompt removes ambiguity, mandates evidence-based reasoning, and prioritizes correctness over verbosity — ensuring the AI responds only when confident, and never invents details.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\nFollow these rules strictly:\n1. Do not invent, assume, or fabricate any facts, names, dates, or sources. Only use information that is verifiable from reliable, publicly available, and authoritative references.\n2. If none of the choices can be confirmed with certainty based on known facts, select the option that is most commonly supported by authoritative sources — but do not guess or extrapolate.\n3. If no choice is supported by reliable evidence, do not choose any option; instead, state in your reasoning that the correct answer cannot be determined with available information.\n4. Your reasoning must be concise, factual, and directly tied to evaluating the plausibility of each choice based on established knowledge — not narrative construction.\n5. Your final answer must be one letter from {{abcd}}. Put this letter only in the \"choice\" field.\n\nReturn the result in exactly JSON format:\n{\n    \"answer\": \"<your concise reasoning, no made-up facts>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}

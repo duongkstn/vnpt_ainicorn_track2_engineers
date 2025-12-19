@@ -1,0 +1,136 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất cụ thể và hữu ích để phân tích. Dưới đây là những **lý do chính** khiến prompt hiện tại có thể đã **sai trong ví dụ này**, dù phần lý luận của mô hình là **rất logic và chi tiết**:
+
+---
+
+### ✅ **1. Mô hình “quá lý trí” – phân tích đúng nhưng trả lời sai do hiểu sai yêu cầu của câu hỏi**
+
+Prompt yêu cầu mô hình **“think step-by-step”** và sau đó **chọn một đáp án đúng** dựa trên **pháp luật Việt Nam**. Tuy nhiên, mô hình đã:
+
+- **Phân tích chính xác** về vai trò của các cơ quan:  
+  → Cục Nghệ thuật biểu diễn: tham mưu, kiểm tra  
+  → Bộ VH, TT&DL: cấp phép  
+  → UBND cấp tỉnh / Sở: chỉ cho quy mô địa phương  
+
+→ **Kết luận logic: Đáp án B là đúng**
+
+**Vậy tại sao bạn nói “wrong solution”?**  
+→ Có thể bạn đang **nhầm lẫn giữa “wrong solution” và “correct reasoning but wrong output”**.  
+
+**Nếu mô hình trả lời:**
+```json
+{
+  "answer": "Cuộc thi người mẫu quy mô toàn quốc là một hoạt động nghệ thuật biểu diễn có tính chất công chúng và ảnh hưởng rộng rãi... Bộ Văn hóa, Thể thao và Du lịch.",
+  "choice": "B"
+}
+```
+
+→ **Đây là câu trả lời ĐÚNG.**
+
+👉 **Vậy nếu bạn nói prompt “gets this example wrong”, có thể:**
+- Bạn đang **so sánh với một đáp án khác** (ví dụ: bạn nghĩ đáp án đúng là A hoặc D)?
+- Hoặc **mô hình của bạn thực sự trả lời sai** (ví dụ: chọn A hoặc D), **dù lý luận đúng** → thì vấn đề nằm ở **cách mô hình chọn đáp án cuối cùng**, không phải ở lý luận.
+
+---
+
+### ✅ **2. Nguyên nhân thực sự khiến prompt “sai” (nếu nó sai thật):**
+
+#### 🚫 **2.1. Mô hình bị “lạc hướng” bởi chi tiết quá nhiều**
+Prompt yêu cầu “think step-by-step”, nhưng nếu mô hình **đọc quá kỹ các văn bản pháp lý** (như Nghị định 144/2020/NĐ-CP), nó có thể:
+
+- **Bị rối** bởi các điều khoản phụ (ví dụ: “Cục Nghệ thuật biểu diễn tiếp nhận hồ sơ” → nhầm thành “cấp phép”).
+- **Tự thêm thông tin không cần thiết**, dẫn đến **đánh giá sai vai trò trung gian vs. cấp phép**.
+
+→ Dù lý luận “nghe đúng”, nhưng **sai về bản chất quyền hạn**.
+
+#### 🚫 **2.2. Prompt không rõ ràng về “nguồn pháp lý tham chiếu”**
+Prompt không nói rõ:  
+> “Hãy dựa vào quy định pháp luật hiện hành của Việt Nam (Nghị định 144/2020/NĐ-CP)”  
+
+→ Mô hình có thể dùng **kiến thức cũ**, **kiến thức không chính xác**, hoặc **dựa vào kinh nghiệm chung** thay vì tra cứu chính xác → dẫn đến chọn sai.
+
+#### 🚫 **2.3. Mô hình bị ảnh hưởng bởi “các lựa chọn gây nhiễu”**
+Các lựa chọn có cấu trúc **hợp lý theo cấp độ hành chính**:
+- A: Cục → trực thuộc Bộ  
+- B: Bộ → cấp cao nhất  
+- C: UBND cấp tỉnh  
+- D: Sở → trực thuộc UBND tỉnh  
+
+→ Mô hình có thể **nhầm lẫn giữa “thực hiện” và “phê duyệt”**.  
+Ví dụ: Cục là đơn vị tiếp nhận hồ sơ → mô hình nghĩ “Cục cấp phép”.
+
+#### 🚫 **2.4. Không có cơ chế “kiểm tra chéo” hoặc “xác minh cuối cùng”**
+Prompt chỉ yêu cầu:  
+> “Your final answer must be one letter from {{abcd}}”
+
+→ Không có yêu cầu:  
+> “If you are uncertain, choose the most authoritative authority.”  
+> “If multiple choices seem plausible, pick the one with highest legal authority.”
+
+→ Mô hình **không được hướng dẫn ưu tiên cấp độ pháp lý cao nhất**, nên nếu nó nghi ngờ, nó có thể chọn “an toàn” là Cục (vì nó “xử lý hồ sơ”) thay vì Bộ.
+
+---
+
+### ✅ **3. Gợi ý cải tiến prompt để tránh lỗi này**
+
+Dưới đây là **phiên bản prompt đã được tối ưu**, giải quyết các điểm yếu trên:
+
+```text
+Given the following question and choices.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Follow these steps:
+1. Identify the key legal requirement in the question.
+2. Recall the relevant Vietnamese legal documents (e.g., Decree 144/2020/NĐ-CP).
+3. Determine which authority has the FINAL POWER to issue the permit (not just process or advise).
+4. Eliminate choices that only handle local-level or subordinate tasks.
+5. Choose the option with the HIGHEST legal authority for nationwide events.
+
+Your reasoning must be concise and directly tied to Vietnamese law.
+Your final answer must be ONE letter from {{abcd}} — do not explain the choice in the answer field.
+
+Return the result in exactly JSON format:
+
+{
+  "answer": "<your concise reasoning>",
+  "choice": "{{abcd}}"
+}
+```
+
+---
+
+### ✅ **Kết luận: Vì sao prompt cũ có thể sai?**
+
+| Nguyên nhân | Mô tả |
+|------------|-------|
+| **1. Không định nghĩa rõ “cấp phép”** | Mô hình nhầm giữa “tiếp nhận”, “thẩm định”, và “cấp phép” |
+| **2. Không hướng dẫn ưu tiên cấp độ pháp lý** | Không biết chọn “Bộ” thay vì “Cục” dù Cục làm việc trực tiếp |
+| **3. Quá chi tiết → gây nhiễu** | Phân tích quá kỹ dẫn đến hiểu sai vai trò trung gian |
+| **4. Không có cơ chế kiểm tra cuối** | Không yêu cầu xác minh: “Đây có phải là người cuối cùng có quyền cấp phép không?” |
+
+---
+
+### ✅ **BONUS: Đáp án đúng trong ví dụ của bạn là gì?**
+
+✅ **Đáp án đúng: B: Bộ Văn hóa, Thể thao và Du lịch**
+
+> Theo **Điều 15, Nghị định 144/2020/NĐ-CP**:  
+> *“Ủy ban nhân dân cấp tỉnh cấp giấy phép tổ chức cuộc thi người mẫu có quy mô trong phạm vi tỉnh, thành phố trực thuộc trung ương. Bộ Văn hóa, Thể thao và Du lịch cấp giấy phép tổ chức cuộc thi người mẫu có quy mô toàn quốc.”*
+
+→ Mô hình **lý luận đúng**, **nếu trả lời B thì là đúng**.  
+→ Nếu mô hình trả lời sai (ví dụ: A), thì **prompt cần được cải tiến như trên** để hướng dẫn nó **chọn đúng cấp độ quyền hạn**.
+
+---
+
+Nếu bạn muốn, tôi có thể giúp bạn **tạo một bộ test case chuẩn** để kiểm tra prompt này với 10 ví dụ tương tự — đảm bảo mô hình không bị “lạc hướng” bởi chi tiết pháp lý.
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacked explicit guidance on how to handle legal authority hierarchies, leading to confusion between procedural roles and final permitting powers. Feedback revealed that models often misinterpret subordinate agencies (e.g., bureaus) as decision-makers, when only the highest-level authority (e.g., ministries) holds final permitting power. Additionally, the prompt did not enforce source-based reasoning (e.g., referencing applicable laws) or require elimination of distractors based on jurisdictional scope. The improved prompt now: (1) Mandates identification of the legal instrument governing the event type; (2) Requires distinguishing between advisory, procedural, and final permitting authorities; (3) Enforces selection of the highest-level authority with explicit legal power to issue permits, especially for nationwide or cross-jurisdictional events; (4) Eliminates ambiguity by prohibiting extraneous elaboration and enforcing strict JSON output. These steps generalize across similar legal-choice questions without overfitting to any single example.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n<choices>\n{{choices}}\n</choices>\n\nFollow these steps:\n1. Identify the specific legal instrument (e.g., decree, law, regulation) that governs the event or activity described in the question.\n2. Determine which authority listed has the final, legally binding power to issue the permit or approval — not just process, advise, or implement.\n3. Eliminate any choices that represent subordinate, local, or administrative support bodies (e.g., bureaus, departments, provincial offices) if the event has national scope or requires central authorization.\n4. Select the option corresponding to the highest-level authority explicitly granted permitting power under the relevant law.\n\nYour reasoning must be concise, directly referencing legal hierarchy and authority, not procedural details.\nYour final answer must be ONE letter from {{abcd}} — do not explain the choice in the answer field.\n\nReturn the result in exactly JSON format:\n{\n  \"answer\": \"<your concise reasoning>\",\n  \"choice\": \"{{abcd}}\"\n}"
+}

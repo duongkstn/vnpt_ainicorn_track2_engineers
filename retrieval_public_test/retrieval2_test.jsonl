@@ -1,0 +1,200 @@
+{"qid": "test_0001", "retrieval": [{"id": "tdtunlp-wikipedia_vi_7564", "score": 0.6178172826766968}]}
+{"qid": "test_0006", "retrieval": [{"id": "tdtunlp-wikipedia_vi_72588", "score": 0.6184238791465759}, {"id": "tdtunlp-wikipedia_vi_11107", "score": 0.6018047332763672}]}
+{"qid": "test_0008", "retrieval": [{"id": "tdtunlp-wikipedia_vi_18502", "score": 0.9802689552307129}, {"id": "tdtunlp-wikipedia_vi_5699", "score": 0.7118747234344482}, {"id": "tdtunlp-wikipedia_vi_28477", "score": 0.6959661245346069}]}
+{"qid": "test_0010", "retrieval": [{"id": "tdtunlp-wikipedia_vi_5746", "score": 0.6116030216217041}, {"id": "tdtunlp-wikipedia_vi_7350", "score": 0.6002926826477051}]}
+{"qid": "test_0012", "retrieval": [{"id": "tdtunlp-wikipedia_vi_68227", "score": 0.6744555234909058}, {"id": "tdtunlp-wikipedia_vi_68264", "score": 0.6407680511474609}, {"id": "tdtunlp-wikipedia_vi_68253", "score": 0.6400277018547058}]}
+{"qid": "test_0013", "retrieval": [{"id": "tdtunlp-wikipedia_vi_18446", "score": 0.669329047203064}, {"id": "tdtunlp-wikipedia_vi_4799", "score": 0.6302216649055481}]}
+{"qid": "test_0014", "retrieval": [{"id": "tdtunlp-wikipedia_vi_93276", "score": 0.628463625907898}, {"id": "tdtunlp-wikipedia_vi_34455", "score": 0.6282626986503601}, {"id": "tdtunlp-wikipedia_vi_109861", "score": 0.6268645524978638}]}
+{"qid": "test_0015", "retrieval": [{"id": "tdtunlp-wikipedia_vi_84573", "score": 0.7985243797302246}, {"id": "tdtunlp-wikipedia_vi_19486", "score": 0.7077893018722534}, {"id": "tdtunlp-wikipedia_vi_5243", "score": 0.6790868043899536}]}
+{"qid": "test_0016", "retrieval": [{"id": "tdtunlp-wikipedia_vi_26022", "score": 0.6815087795257568}, {"id": "tdtunlp-wikipedia_vi_20661", "score": 0.6733528971672058}, {"id": "tdtunlp-wikipedia_vi_22487", "score": 0.6685526371002197}]}
+{"qid": "test_0017", "retrieval": [{"id": "tdtunlp-wikipedia_vi_28322", "score": 0.695827305316925}, {"id": "tdtunlp-wikipedia_vi_47066", "score": 0.6672618389129639}, {"id": "tdtunlp-wikipedia_vi_14260", "score": 0.6625543832778931}]}
+{"qid": "test_0018", "retrieval": [{"id": "tdtunlp-wikipedia_vi_15958", "score": 0.970601499080658}, {"id": "tdtunlp-wikipedia_vi_26393", "score": 0.7026010155677795}, {"id": "tdtunlp-wikipedia_vi_29576", "score": 0.6593890190124512}]}
+{"qid": "test_0020", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3982", "score": 0.8446112275123596}, {"id": "tdtunlp-wikipedia_vi_71792", "score": 0.7517021894454956}, {"id": "taidng-UIT-ViQuAD2.0_3046", "score": 0.7448972463607788}]}
+{"qid": "test_0021", "retrieval": [{"id": "tdtunlp-wikipedia_vi_8252", "score": 0.8907728791236877}, {"id": "taidng-UIT-ViQuAD2.0_3794", "score": 0.7876058220863342}, {"id": "tdtunlp-wikipedia_vi_17841", "score": 0.7513250112533569}]}
+{"qid": "test_0022", "retrieval": [{"id": "tdtunlp-wikipedia_vi_29512", "score": 0.6385583877563477}]}
+{"qid": "test_0023", "retrieval": [{"id": "tdtunlp-wikipedia_vi_6156", "score": 0.7664527893066406}, {"id": "tdtunlp-wikipedia_vi_6320", "score": 0.6813176870346069}, {"id": "tdtunlp-wikipedia_vi_5669", "score": 0.672244668006897}]}
+{"qid": "test_0024", "retrieval": [{"id": "tdtunlp-wikipedia_vi_11717", "score": 0.7343271374702454}, {"id": "tdtunlp-wikipedia_vi_13873", "score": 0.717477560043335}, {"id": "tdtunlp-wikipedia_vi_8890", "score": 0.7134228944778442}]}
+{"qid": "test_0025", "retrieval": [{"id": "tdtunlp-wikipedia_vi_39842", "score": 0.6114664673805237}]}
+{"qid": "test_0026", "retrieval": [{"id": "tdtunlp-wikipedia_vi_67030", "score": 0.6173551082611084}, {"id": "tdtunlp-wikipedia_vi_108272", "score": 0.6057422161102295}]}
+{"qid": "test_0028", "retrieval": [{"id": "tdtunlp-wikipedia_vi_127706", "score": 0.7772062420845032}, {"id": "tdtunlp-wikipedia_vi_73092", "score": 0.6942349672317505}, {"id": "tdtunlp-wikipedia_vi_10817", "score": 0.6203097701072693}]}
+{"qid": "test_0033", "retrieval": [{"id": "tdtunlp-wikipedia_vi_13967", "score": 0.6249675750732422}, {"id": "tdtunlp-wikipedia_vi_26219", "score": 0.6218844652175903}, {"id": "tdtunlp-wikipedia_vi_15533", "score": 0.6207907199859619}]}
+{"qid": "test_0034", "retrieval": [{"id": "tdtunlp-wikipedia_vi_29419", "score": 0.6120017766952515}]}
+{"qid": "test_0038", "retrieval": [{"id": "tdtunlp-wikipedia_vi_67643", "score": 0.602020800113678}]}
+{"qid": "test_0039", "retrieval": [{"id": "tdtunlp-wikipedia_vi_124841", "score": 0.6420692801475525}]}
+{"qid": "test_0040", "retrieval": [{"id": "tdtunlp-wikipedia_vi_29201", "score": 0.6479322910308838}]}
+{"qid": "test_0042", "retrieval": [{"id": "tdtunlp-wikipedia_vi_42015", "score": 0.8685779571533203}, {"id": "tdtunlp-wikipedia_vi_125030", "score": 0.8205147981643677}, {"id": "tdtunlp-wikipedia_vi_121502", "score": 0.7445172667503357}]}
+{"qid": "test_0043", "retrieval": [{"id": "tdtunlp-wikipedia_vi_68238", "score": 0.6063668727874756}]}
+{"qid": "test_0044", "retrieval": [{"id": "tdtunlp-wikipedia_vi_19335", "score": 0.6431306600570679}, {"id": "tdtunlp-wikipedia_vi_25287", "score": 0.6356539726257324}, {"id": "tdtunlp-wikipedia_vi_119676", "score": 0.6346325874328613}]}
+{"qid": "test_0046", "retrieval": [{"id": "doc_105", "score": 0.6413447856903076}, {"id": "doc_110", "score": 0.6137843132019043}, {"id": "doc_112", "score": 0.6044202446937561}]}
+{"qid": "test_0048", "retrieval": [{"id": "tdtunlp-wikipedia_vi_4490", "score": 0.6366822719573975}]}
+{"qid": "test_0050", "retrieval": [{"id": "tdtunlp-wikipedia_vi_23508", "score": 0.6569368839263916}, {"id": "tdtunlp-wikipedia_vi_24339", "score": 0.648931622505188}]}
+{"qid": "test_0052", "retrieval": [{"id": "tdtunlp-wikipedia_vi_79149", "score": 0.6195511817932129}, {"id": "tdtunlp-wikipedia_vi_92273", "score": 0.6043683886528015}]}
+{"qid": "test_0059", "retrieval": [{"id": "tdtunlp-wikipedia_vi_21110", "score": 0.6434633731842041}, {"id": "tdtunlp-wikipedia_vi_13123", "score": 0.6169341802597046}, {"id": "tdtunlp-wikipedia_vi_9585", "score": 0.6104483008384705}]}
+{"qid": "test_0063", "retrieval": [{"id": "tdtunlp-wikipedia_vi_19478", "score": 0.6655430793762207}, {"id": "tdtunlp-wikipedia_vi_68098", "score": 0.6183608174324036}, {"id": "tdtunlp-wikipedia_vi_68149", "score": 0.617548942565918}]}
+{"qid": "test_0064", "retrieval": [{"id": "tdtunlp-wikipedia_vi_63884", "score": 0.6260985136032104}]}
+{"qid": "test_0069", "retrieval": [{"id": "tdtunlp-wikipedia_vi_77131", "score": 0.7132095694541931}, {"id": "tdtunlp-wikipedia_vi_18585", "score": 0.6324058175086975}, {"id": "tdtunlp-wikipedia_vi_9937", "score": 0.6217961311340332}]}
+{"qid": "test_0070", "retrieval": [{"id": "tdtunlp-wikipedia_vi_32448", "score": 0.8871588706970215}, {"id": "taidng-UIT-ViQuAD2.0_3935", "score": 0.6869031190872192}, {"id": "tdtunlp-wikipedia_vi_16553", "score": 0.658501148223877}]}
+{"qid": "test_0071", "retrieval": [{"id": "tdtunlp-wikipedia_vi_13919", "score": 0.7687860727310181}, {"id": "tdtunlp-wikipedia_vi_30167", "score": 0.741142988204956}, {"id": "tdtunlp-wikipedia_vi_28362", "score": 0.70632004737854}]}
+{"qid": "test_0073", "retrieval": [{"id": "tdtunlp-wikipedia_vi_21819", "score": 0.6542231440544128}, {"id": "tdtunlp-wikipedia_vi_20453", "score": 0.652863621711731}, {"id": "tdtunlp-wikipedia_vi_17728", "score": 0.6398709416389465}]}
+{"qid": "test_0075", "retrieval": [{"id": "tdtunlp-wikipedia_vi_19602", "score": 0.6506568193435669}]}
+{"qid": "test_0076", "retrieval": [{"id": "tdtunlp-wikipedia_vi_104683", "score": 0.6838815212249756}, {"id": "tdtunlp-wikipedia_vi_4653", "score": 0.676423966884613}, {"id": "tdtunlp-wikipedia_vi_19745", "score": 0.6324675679206848}]}
+{"qid": "test_0077", "retrieval": [{"id": "tdtunlp-wikipedia_vi_10242", "score": 0.7476493120193481}, {"id": "tdtunlp-wikipedia_vi_52223", "score": 0.714264452457428}, {"id": "tdtunlp-wikipedia_vi_8294", "score": 0.6991761326789856}]}
+{"qid": "test_0080", "retrieval": [{"id": "tdtunlp-wikipedia_vi_30246", "score": 0.6582473516464233}, {"id": "tdtunlp-wikipedia_vi_22487", "score": 0.6513177752494812}, {"id": "taidng-UIT-ViQuAD2.0_3558", "score": 0.6500325202941895}]}
+{"qid": "test_0083", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_483", "score": 0.8061356544494629}, {"id": "taidng-UIT-ViQuAD2.0_481", "score": 0.7389602661132812}, {"id": "taidng-UIT-ViQuAD2.0_432", "score": 0.7030420303344727}]}
+{"qid": "test_0087", "retrieval": [{"id": "tdtunlp-wikipedia_vi_19080", "score": 0.6074305176734924}]}
+{"qid": "test_0089", "retrieval": [{"id": "tdtunlp-wikipedia_vi_67024", "score": 0.6972991228103638}, {"id": "tdtunlp-wikipedia_vi_68149", "score": 0.6848028302192688}]}
+{"qid": "test_0091", "retrieval": [{"id": "tdtunlp-wikipedia_vi_45483", "score": 0.6246193647384644}]}
+{"qid": "test_0095", "retrieval": [{"id": "tdtunlp-wikipedia_vi_6094", "score": 0.6463495492935181}, {"id": "tdtunlp-wikipedia_vi_75099", "score": 0.6324005126953125}, {"id": "tdtunlp-wikipedia_vi_18604", "score": 0.6273307204246521}]}
+{"qid": "test_0096", "retrieval": [{"id": "tdtunlp-wikipedia_vi_11670", "score": 0.8512054681777954}, {"id": "tdtunlp-wikipedia_vi_33808", "score": 0.732117235660553}, {"id": "tdtunlp-wikipedia_vi_11671", "score": 0.7289792895317078}]}
+{"qid": "test_0098", "retrieval": [{"id": "tdtunlp-wikipedia_vi_20227", "score": 0.7837493419647217}, {"id": "taidng-UIT-ViQuAD2.0_3004", "score": 0.753387987613678}, {"id": "tdtunlp-wikipedia_vi_95601", "score": 0.7182222604751587}]}
+{"qid": "test_0100", "retrieval": [{"id": "tdtunlp-wikipedia_vi_14248", "score": 0.6411470770835876}]}
+{"qid": "test_0101", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3363", "score": 0.6166000366210938}]}
+{"qid": "test_0103", "retrieval": [{"id": "tdtunlp-wikipedia_vi_22487", "score": 0.6645258665084839}, {"id": "tdtunlp-wikipedia_vi_89068", "score": 0.6358873844146729}, {"id": "tdtunlp-wikipedia_vi_25936", "score": 0.6267254948616028}]}
+{"qid": "test_0105", "retrieval": [{"id": "tdtunlp-wikipedia_vi_5657", "score": 0.7167346477508545}, {"id": "tdtunlp-wikipedia_vi_5616", "score": 0.6797876358032227}, {"id": "tdtunlp-wikipedia_vi_91174", "score": 0.6407938003540039}]}
+{"qid": "test_0106", "retrieval": [{"id": "tdtunlp-wikipedia_vi_11921", "score": 0.7058812379837036}, {"id": "tdtunlp-wikipedia_vi_18821", "score": 0.6197165846824646}]}
+{"qid": "test_0109", "retrieval": [{"id": "tdtunlp-wikipedia_vi_7564", "score": 0.6659769415855408}, {"id": "tdtunlp-wikipedia_vi_11935", "score": 0.6603404879570007}, {"id": "tdtunlp-wikipedia_vi_123114", "score": 0.6151994466781616}]}
+{"qid": "test_0111", "retrieval": [{"id": "tdtunlp-wikipedia_vi_14682", "score": 0.6599791049957275}, {"id": "tdtunlp-wikipedia_vi_9953", "score": 0.6584935784339905}, {"id": "tdtunlp-wikipedia_vi_71473", "score": 0.6335601806640625}]}
+{"qid": "test_0114", "retrieval": [{"id": "tdtunlp-wikipedia_vi_4798", "score": 0.6467013955116272}, {"id": "tdtunlp-wikipedia_vi_18380", "score": 0.6220312118530273}, {"id": "taidng-UIT-ViQuAD2.0_576", "score": 0.6158663630485535}]}
+{"qid": "test_0118", "retrieval": [{"id": "tdtunlp-wikipedia_vi_13136", "score": 0.6107200384140015}]}
+{"qid": "test_0119", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4002", "score": 0.6970089673995972}, {"id": "taidng-UIT-ViQuAD2.0_2904", "score": 0.6466883420944214}, {"id": "tdtunlp-wikipedia_vi_12689", "score": 0.6397427320480347}]}
+{"qid": "test_0121", "retrieval": [{"id": "tdtunlp-wikipedia_vi_82396", "score": 0.6024391651153564}]}
+{"qid": "test_0122", "retrieval": [{"id": "tdtunlp-wikipedia_vi_8307", "score": 0.7012380957603455}, {"id": "taidng-UIT-ViQuAD2.0_2272", "score": 0.6934158802032471}, {"id": "tdtunlp-wikipedia_vi_117921", "score": 0.6801745891571045}]}
+{"qid": "test_0123", "retrieval": [{"id": "tdtunlp-wikipedia_vi_4748", "score": 0.6268866062164307}, {"id": "tdtunlp-wikipedia_vi_14429", "score": 0.6033347845077515}, {"id": "tdtunlp-wikipedia_vi_31966", "score": 0.6028604507446289}]}
+{"qid": "test_0124", "retrieval": [{"id": "tdtunlp-wikipedia_vi_28166", "score": 0.7122327089309692}, {"id": "tdtunlp-wikipedia_vi_32156", "score": 0.6884557008743286}, {"id": "tdtunlp-wikipedia_vi_33922", "score": 0.6734775304794312}]}
+{"qid": "test_0127", "retrieval": [{"id": "tdtunlp-wikipedia_vi_20747", "score": 0.6330254673957825}]}
+{"qid": "test_0128", "retrieval": [{"id": "tdtunlp-wikipedia_vi_70032", "score": 0.9780511856079102}, {"id": "tdtunlp-wikipedia_vi_8981", "score": 0.6943888068199158}, {"id": "tdtunlp-wikipedia_vi_21799", "score": 0.6251291632652283}]}
+{"qid": "test_0130", "retrieval": [{"id": "tdtunlp-wikipedia_vi_108975", "score": 0.695565402507782}, {"id": "tdtunlp-wikipedia_vi_13288", "score": 0.6397004127502441}, {"id": "tdtunlp-wikipedia_vi_22160", "score": 0.6268836855888367}]}
+{"qid": "test_0131", "retrieval": [{"id": "tdtunlp-wikipedia_vi_16809", "score": 0.6069765090942383}]}
+{"qid": "test_0133", "retrieval": [{"id": "tdtunlp-wikipedia_vi_73162", "score": 0.758538007736206}, {"id": "tdtunlp-wikipedia_vi_30684", "score": 0.7519022822380066}, {"id": "tdtunlp-wikipedia_vi_16672", "score": 0.6724188327789307}]}
+{"qid": "test_0134", "retrieval": [{"id": "tdtunlp-wikipedia_vi_9770", "score": 0.6871055960655212}, {"id": "tdtunlp-wikipedia_vi_9771", "score": 0.6671077609062195}, {"id": "tdtunlp-wikipedia_vi_22645", "score": 0.6027397513389587}]}
+{"qid": "test_0139", "retrieval": [{"id": "tdtunlp-wikipedia_vi_104328", "score": 0.6568326950073242}, {"id": "tdtunlp-wikipedia_vi_14992", "score": 0.6541045904159546}, {"id": "tdtunlp-wikipedia_vi_11649", "score": 0.6354976892471313}]}
+{"qid": "test_0140", "retrieval": [{"id": "tdtunlp-wikipedia_vi_93221", "score": 0.6766043901443481}, {"id": "tdtunlp-wikipedia_vi_93079", "score": 0.6622200608253479}, {"id": "tdtunlp-wikipedia_vi_92366", "score": 0.6481165885925293}]}
+{"qid": "test_0141", "retrieval": [{"id": "tdtunlp-wikipedia_vi_6018", "score": 0.6821566820144653}, {"id": "tdtunlp-wikipedia_vi_125584", "score": 0.6460304856300354}, {"id": "tdtunlp-wikipedia_vi_15155", "score": 0.6458555459976196}]}
+{"qid": "test_0142", "retrieval": [{"id": "tdtunlp-wikipedia_vi_4837", "score": 0.790992021560669}, {"id": "tdtunlp-wikipedia_vi_5377", "score": 0.6813837289810181}, {"id": "tdtunlp-wikipedia_vi_4705", "score": 0.660485565662384}]}
+{"qid": "test_0143", "retrieval": [{"id": "tdtunlp-wikipedia_vi_73161", "score": 0.6161990165710449}, {"id": "tdtunlp-wikipedia_vi_23917", "score": 0.6131118535995483}, {"id": "tdtunlp-wikipedia_vi_16719", "score": 0.6089692115783691}]}
+{"qid": "test_0145", "retrieval": [{"id": "tdtunlp-wikipedia_vi_77319", "score": 0.6032282114028931}]}
+{"qid": "test_0146", "retrieval": [{"id": "tdtunlp-wikipedia_vi_10580", "score": 0.714531421661377}, {"id": "tdtunlp-wikipedia_vi_5734", "score": 0.7085402011871338}, {"id": "tdtunlp-wikipedia_vi_8143", "score": 0.7042192220687866}]}
+{"qid": "test_0147", "retrieval": [{"id": "tdtunlp-wikipedia_vi_6462", "score": 0.6365048885345459}]}
+{"qid": "test_0148", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3781", "score": 0.6341758966445923}, {"id": "taidng-UIT-ViQuAD2.0_1061", "score": 0.625536322593689}, {"id": "taidng-UIT-ViQuAD2.0_3782", "score": 0.621787965297699}]}
+{"qid": "test_0149", "retrieval": [{"id": "tdtunlp-wikipedia_vi_85731", "score": 0.6529420614242554}]}
+{"qid": "test_0150", "retrieval": [{"id": "tdtunlp-wikipedia_vi_10320", "score": 0.7115375995635986}, {"id": "tdtunlp-wikipedia_vi_16090", "score": 0.6926245093345642}, {"id": "tdtunlp-wikipedia_vi_73323", "score": 0.6650853157043457}]}
+{"qid": "test_0151", "retrieval": [{"id": "tdtunlp-wikipedia_vi_12689", "score": 0.6113775372505188}]}
+{"qid": "test_0152", "retrieval": [{"id": "tdtunlp-wikipedia_vi_5817", "score": 0.8479220271110535}, {"id": "tdtunlp-wikipedia_vi_25511", "score": 0.6991739273071289}, {"id": "tdtunlp-wikipedia_vi_21176", "score": 0.6929894089698792}]}
+{"qid": "test_0154", "retrieval": [{"id": "tdtunlp-wikipedia_vi_75360", "score": 0.8492305278778076}, {"id": "taidng-UIT-ViQuAD2.0_2883", "score": 0.7518788576126099}, {"id": "taidng-UIT-ViQuAD2.0_2884", "score": 0.7415015697479248}]}
+{"qid": "test_0155", "retrieval": [{"id": "tdtunlp-wikipedia_vi_123114", "score": 0.6127792596817017}, {"id": "tdtunlp-wikipedia_vi_10046", "score": 0.6122018694877625}]}
+{"qid": "test_0158", "retrieval": [{"id": "tdtunlp-wikipedia_vi_30234", "score": 0.6552542448043823}, {"id": "tdtunlp-wikipedia_vi_22645", "score": 0.6320492625236511}, {"id": "tdtunlp-wikipedia_vi_9951", "score": 0.6136586666107178}]}
+{"qid": "test_0164", "retrieval": [{"id": "tdtunlp-wikipedia_vi_127031", "score": 0.6955154538154602}, {"id": "tdtunlp-wikipedia_vi_88965", "score": 0.6680595874786377}, {"id": "tdtunlp-wikipedia_vi_6887", "score": 0.6048574447631836}]}
+{"qid": "test_0166", "retrieval": [{"id": "tdtunlp-wikipedia_vi_10628", "score": 0.7834440469741821}, {"id": "tdtunlp-wikipedia_vi_29658", "score": 0.7580726742744446}, {"id": "tdtunlp-wikipedia_vi_109923", "score": 0.7419496178627014}]}
+{"qid": "test_0168", "retrieval": [{"id": "tdtunlp-wikipedia_vi_12460", "score": 0.6631907820701599}, {"id": "tdtunlp-wikipedia_vi_4490", "score": 0.6582536697387695}, {"id": "tdtunlp-wikipedia_vi_33298", "score": 0.6473178267478943}]}
+{"qid": "test_0169", "retrieval": [{"id": "tdtunlp-wikipedia_vi_13234", "score": 0.6605616211891174}]}
+{"qid": "test_0173", "retrieval": [{"id": "tdtunlp-wikipedia_vi_75816", "score": 0.6313204765319824}]}
+{"qid": "test_0175", "retrieval": [{"id": "tdtunlp-wikipedia_vi_125647", "score": 0.7357891798019409}, {"id": "tdtunlp-wikipedia_vi_125597", "score": 0.7237416505813599}, {"id": "tdtunlp-wikipedia_vi_125590", "score": 0.7166839241981506}]}
+{"qid": "test_0176", "retrieval": [{"id": "tdtunlp-wikipedia_vi_82012", "score": 0.695557713508606}, {"id": "tdtunlp-wikipedia_vi_63676", "score": 0.6448079347610474}, {"id": "tdtunlp-wikipedia_vi_8468", "score": 0.6133801937103271}]}
+{"qid": "test_0177", "retrieval": [{"id": "tdtunlp-wikipedia_vi_75099", "score": 0.6202194690704346}]}
+{"qid": "test_0178", "retrieval": [{"id": "tdtunlp-wikipedia_vi_28357", "score": 0.6734111309051514}, {"id": "tdtunlp-wikipedia_vi_91179", "score": 0.6700048446655273}, {"id": "tdtunlp-wikipedia_vi_41159", "score": 0.6611753106117249}]}
+{"qid": "test_0179", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4050", "score": 0.6293472051620483}]}
+{"qid": "test_0180", "retrieval": [{"id": "tdtunlp-wikipedia_vi_12950", "score": 0.6010503768920898}]}
+{"qid": "test_0184", "retrieval": [{"id": "tdtunlp-wikipedia_vi_18550", "score": 0.6303976774215698}, {"id": "doc_110", "score": 0.6193459033966064}, {"id": "tdtunlp-wikipedia_vi_9266", "score": 0.6144437789916992}]}
+{"qid": "test_0186", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4356", "score": 0.6060348749160767}]}
+{"qid": "test_0187", "retrieval": [{"id": "tdtunlp-wikipedia_vi_25578", "score": 0.647435188293457}, {"id": "tdtunlp-wikipedia_vi_7362", "score": 0.6384422183036804}]}
+{"qid": "test_0188", "retrieval": [{"id": "tdtunlp-wikipedia_vi_22487", "score": 0.667290449142456}, {"id": "tdtunlp-wikipedia_vi_7043", "score": 0.6450350284576416}, {"id": "tdtunlp-wikipedia_vi_25936", "score": 0.644615888595581}]}
+{"qid": "test_0189", "retrieval": [{"id": "tdtunlp-wikipedia_vi_93719", "score": 0.6324498057365417}, {"id": "tdtunlp-wikipedia_vi_66841", "score": 0.6100137233734131}]}
+{"qid": "test_0191", "retrieval": [{"id": "tdtunlp-wikipedia_vi_79149", "score": 0.663437008857727}, {"id": "tdtunlp-wikipedia_vi_92273", "score": 0.656585693359375}, {"id": "tdtunlp-wikipedia_vi_30965", "score": 0.6365830898284912}]}
+{"qid": "test_0195", "retrieval": [{"id": "tdtunlp-wikipedia_vi_16133", "score": 0.6119203567504883}, {"id": "tdtunlp-wikipedia_vi_11081", "score": 0.6021318435668945}, {"id": "tdtunlp-wikipedia_vi_127909", "score": 0.6001341342926025}]}
+{"qid": "test_0196", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3360", "score": 0.6631945371627808}, {"id": "tdtunlp-wikipedia_vi_11025", "score": 0.6343129277229309}, {"id": "taidng-UIT-ViQuAD2.0_3361", "score": 0.6314826011657715}]}
+{"qid": "test_0197", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3755", "score": 0.6193735003471375}, {"id": "tdtunlp-wikipedia_vi_13514", "score": 0.6003092527389526}]}
+{"qid": "test_0198", "retrieval": [{"id": "tdtunlp-wikipedia_vi_26189", "score": 0.6947509050369263}, {"id": "tdtunlp-wikipedia_vi_17583", "score": 0.6309590339660645}, {"id": "tdtunlp-wikipedia_vi_73140", "score": 0.6219295263290405}]}
+{"qid": "test_0201", "retrieval": [{"id": "tdtunlp-wikipedia_vi_92502", "score": 0.6498560905456543}]}
+{"qid": "test_0202", "retrieval": [{"id": "tdtunlp-wikipedia_vi_9044", "score": 0.6660226583480835}, {"id": "tdtunlp-wikipedia_vi_92872", "score": 0.6336138248443604}, {"id": "tdtunlp-wikipedia_vi_5918", "score": 0.6328225135803223}]}
+{"qid": "test_0205", "retrieval": [{"id": "tdtunlp-wikipedia_vi_73394", "score": 0.6029309630393982}]}
+{"qid": "test_0206", "retrieval": [{"id": "tdtunlp-wikipedia_vi_10927", "score": 0.6461859941482544}, {"id": "tdtunlp-wikipedia_vi_119767", "score": 0.6399036645889282}, {"id": "tdtunlp-wikipedia_vi_12430", "score": 0.6388967037200928}]}
+{"qid": "test_0208", "retrieval": [{"id": "tdtunlp-wikipedia_vi_13330", "score": 0.609795093536377}]}
+{"qid": "test_0209", "retrieval": [{"id": "tdtunlp-wikipedia_vi_7139", "score": 0.9657694101333618}, {"id": "tdtunlp-wikipedia_vi_25013", "score": 0.7181094288825989}, {"id": "tdtunlp-wikipedia_vi_25735", "score": 0.7121882438659668}]}
+{"qid": "test_0211", "retrieval": [{"id": "tdtunlp-wikipedia_vi_39813", "score": 0.9318819642066956}, {"id": "tdtunlp-wikipedia_vi_124853", "score": 0.79507976770401}, {"id": "taidng-UIT-ViQuAD2.0_2729", "score": 0.7524760961532593}]}
+{"qid": "test_0212", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3741", "score": 0.8990567922592163}, {"id": "tdtunlp-wikipedia_vi_15531", "score": 0.699951171875}, {"id": "taidng-UIT-ViQuAD2.0_1135", "score": 0.6905865669250488}]}
+{"qid": "test_0214", "retrieval": [{"id": "tdtunlp-wikipedia_vi_98791", "score": 0.6476539373397827}]}
+{"qid": "test_0215", "retrieval": [{"id": "doc_112", "score": 0.7623327374458313}, {"id": "doc_105", "score": 0.7213200330734253}, {"id": "doc_113", "score": 0.707287609577179}]}
+{"qid": "test_0216", "retrieval": [{"id": "tdtunlp-wikipedia_vi_68257", "score": 0.6832484602928162}, {"id": "tdtunlp-wikipedia_vi_116183", "score": 0.6445701122283936}, {"id": "tdtunlp-wikipedia_vi_7574", "score": 0.6444113254547119}]}
+{"qid": "test_0217", "retrieval": [{"id": "doc_342", "score": 0.7188646793365479}, {"id": "tdtunlp-wikipedia_vi_11957", "score": 0.6104164123535156}]}
+{"qid": "test_0221", "retrieval": [{"id": "tdtunlp-wikipedia_vi_18708", "score": 0.6032947897911072}]}
+{"qid": "test_0222", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1725", "score": 0.7011682987213135}, {"id": "tdtunlp-wikipedia_vi_6365", "score": 0.6644300818443298}, {"id": "tdtunlp-wikipedia_vi_29328", "score": 0.6568957567214966}]}
+{"qid": "test_0223", "retrieval": [{"id": "tdtunlp-wikipedia_vi_7349", "score": 0.672226071357727}, {"id": "tdtunlp-wikipedia_vi_33207", "score": 0.6524149179458618}, {"id": "tdtunlp-wikipedia_vi_107981", "score": 0.6497009992599487}]}
+{"qid": "test_0224", "retrieval": [{"id": "doc_109", "score": 0.6843434572219849}, {"id": "doc_110", "score": 0.6774226427078247}, {"id": "doc_111", "score": 0.6743888854980469}]}
+{"qid": "test_0226", "retrieval": [{"id": "tdtunlp-wikipedia_vi_4747", "score": 0.6340253353118896}]}
+{"qid": "test_0228", "retrieval": [{"id": "tdtunlp-wikipedia_vi_25539", "score": 0.6585500240325928}, {"id": "tdtunlp-wikipedia_vi_6827", "score": 0.6526733636856079}, {"id": "tdtunlp-wikipedia_vi_15071", "score": 0.6480915546417236}]}
+{"qid": "test_0232", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2991", "score": 0.6253612041473389}]}
+{"qid": "test_0235", "retrieval": [{"id": "tdtunlp-wikipedia_vi_93540", "score": 0.625059962272644}, {"id": "tdtunlp-wikipedia_vi_93692", "score": 0.6058312058448792}]}
+{"qid": "test_0236", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4293", "score": 0.614048957824707}]}
+{"qid": "test_0237", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_2365", "score": 0.7660872340202332}, {"id": "taidng-UIT-ViQuAD2.0_2367", "score": 0.7531251907348633}, {"id": "taidng-UIT-ViQuAD2.0_2364", "score": 0.7522217035293579}]}
+{"qid": "test_0239", "retrieval": [{"id": "tdtunlp-wikipedia_vi_95523", "score": 0.6463562250137329}, {"id": "tdtunlp-wikipedia_vi_75370", "score": 0.6003608107566833}]}
+{"qid": "test_0241", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1940", "score": 0.7755847573280334}, {"id": "taidng-UIT-ViQuAD2.0_1942", "score": 0.7621976137161255}, {"id": "taidng-UIT-ViQuAD2.0_1944", "score": 0.7534317970275879}]}
+{"qid": "test_0244", "retrieval": [{"id": "tdtunlp-wikipedia_vi_11223", "score": 0.6296621561050415}]}
+{"qid": "test_0245", "retrieval": [{"id": "tdtunlp-wikipedia_vi_56212", "score": 0.7311602830886841}, {"id": "tdtunlp-wikipedia_vi_6367", "score": 0.7279815077781677}, {"id": "tdtunlp-wikipedia_vi_127127", "score": 0.704316258430481}]}
+{"qid": "test_0246", "retrieval": [{"id": "tdtunlp-wikipedia_vi_92603", "score": 0.6391454935073853}, {"id": "tdtunlp-wikipedia_vi_93242", "score": 0.6342375874519348}, {"id": "tdtunlp-wikipedia_vi_101706", "score": 0.6243619322776794}]}
+{"qid": "test_0247", "retrieval": [{"id": "tdtunlp-wikipedia_vi_31632", "score": 0.7626562118530273}, {"id": "tdtunlp-wikipedia_vi_31625", "score": 0.6263171434402466}, {"id": "tdtunlp-wikipedia_vi_66672", "score": 0.6215190291404724}]}
+{"qid": "test_0249", "retrieval": [{"id": "tdtunlp-wikipedia_vi_5618", "score": 0.6279795169830322}, {"id": "tdtunlp-wikipedia_vi_11715", "score": 0.6011924743652344}]}
+{"qid": "test_0251", "retrieval": [{"id": "tdtunlp-wikipedia_vi_16368", "score": 0.6789451241493225}, {"id": "tdtunlp-wikipedia_vi_68257", "score": 0.613436222076416}, {"id": "tdtunlp-wikipedia_vi_7259", "score": 0.6045450568199158}]}
+{"qid": "test_0252", "retrieval": [{"id": "tdtunlp-wikipedia_vi_92840", "score": 0.6454738974571228}, {"id": "tdtunlp-wikipedia_vi_101706", "score": 0.631881833076477}, {"id": "tdtunlp-wikipedia_vi_92836", "score": 0.6273451447486877}]}
+{"qid": "test_0253", "retrieval": [{"id": "tdtunlp-wikipedia_vi_6987", "score": 0.610244870185852}, {"id": "tdtunlp-wikipedia_vi_5201", "score": 0.6068572402000427}, {"id": "tdtunlp-wikipedia_vi_15796", "score": 0.6034332513809204}]}
+{"qid": "test_0254", "retrieval": [{"id": "tdtunlp-wikipedia_vi_14769", "score": 0.6335203647613525}, {"id": "tdtunlp-wikipedia_vi_12488", "score": 0.6213589906692505}, {"id": "tdtunlp-wikipedia_vi_4794", "score": 0.6121381521224976}]}
+{"qid": "test_0255", "retrieval": [{"id": "tdtunlp-wikipedia_vi_93809", "score": 0.6175966262817383}, {"id": "taidng-UIT-ViQuAD2.0_740", "score": 0.6074893474578857}]}
+{"qid": "test_0256", "retrieval": [{"id": "tdtunlp-wikipedia_vi_19001", "score": 0.7755685448646545}, {"id": "tdtunlp-wikipedia_vi_125652", "score": 0.7368179559707642}, {"id": "tdtunlp-wikipedia_vi_12532", "score": 0.7255849838256836}]}
+{"qid": "test_0257", "retrieval": [{"id": "tdtunlp-wikipedia_vi_5401", "score": 0.6761064529418945}, {"id": "tdtunlp-wikipedia_vi_9756", "score": 0.6428424715995789}, {"id": "tdtunlp-wikipedia_vi_5430", "score": 0.6352772116661072}]}
+{"qid": "test_0259", "retrieval": [{"id": "tdtunlp-wikipedia_vi_9365", "score": 0.6064934730529785}]}
+{"qid": "test_0260", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_4298", "score": 0.6087919473648071}]}
+{"qid": "test_0261", "retrieval": [{"id": "tdtunlp-wikipedia_vi_11983", "score": 0.8982280492782593}, {"id": "tdtunlp-wikipedia_vi_128554", "score": 0.7612841725349426}, {"id": "tdtunlp-wikipedia_vi_14243", "score": 0.7523267269134521}]}
+{"qid": "test_0262", "retrieval": [{"id": "tdtunlp-wikipedia_vi_21275", "score": 0.6203407049179077}, {"id": "tdtunlp-wikipedia_vi_7307", "score": 0.6193297505378723}, {"id": "taidng-UIT-ViQuAD2.0_2371", "score": 0.6162041425704956}]}
+{"qid": "test_0263", "retrieval": [{"id": "tdtunlp-wikipedia_vi_26547", "score": 0.9584171772003174}, {"id": "tdtunlp-wikipedia_vi_14815", "score": 0.749370276927948}, {"id": "tdtunlp-wikipedia_vi_28321", "score": 0.6828882694244385}]}
+{"qid": "test_0265", "retrieval": [{"id": "tdtunlp-wikipedia_vi_12756", "score": 0.6436089873313904}, {"id": "tdtunlp-wikipedia_vi_81720", "score": 0.6189731359481812}]}
+{"qid": "test_0269", "retrieval": [{"id": "tdtunlp-wikipedia_vi_29868", "score": 0.6201534271240234}, {"id": "tdtunlp-wikipedia_vi_29735", "score": 0.6014131307601929}, {"id": "tdtunlp-wikipedia_vi_16359", "score": 0.6014108061790466}]}
+{"qid": "test_0270", "retrieval": [{"id": "tdtunlp-wikipedia_vi_8362", "score": 0.6163737773895264}, {"id": "tdtunlp-wikipedia_vi_19080", "score": 0.6096605658531189}]}
+{"qid": "test_0273", "retrieval": [{"id": "doc_342", "score": 0.6455272436141968}, {"id": "tdtunlp-wikipedia_vi_11957", "score": 0.6210355758666992}]}
+{"qid": "test_0276", "retrieval": [{"id": "tdtunlp-wikipedia_vi_104706", "score": 0.6858630180358887}, {"id": "tdtunlp-wikipedia_vi_9078", "score": 0.6839839220046997}, {"id": "tdtunlp-wikipedia_vi_12662", "score": 0.676797091960907}]}
+{"qid": "test_0281", "retrieval": [{"id": "tdtunlp-wikipedia_vi_40550", "score": 0.7488294839859009}, {"id": "tdtunlp-wikipedia_vi_10814", "score": 0.6936588287353516}, {"id": "tdtunlp-wikipedia_vi_76117", "score": 0.6689006090164185}]}
+{"qid": "test_0282", "retrieval": [{"id": "tdtunlp-wikipedia_vi_124910", "score": 0.6501641273498535}, {"id": "tdtunlp-wikipedia_vi_20625", "score": 0.6380598545074463}, {"id": "tdtunlp-wikipedia_vi_118834", "score": 0.6125046014785767}]}
+{"qid": "test_0285", "retrieval": [{"id": "tdtunlp-wikipedia_vi_9680", "score": 0.692102313041687}, {"id": "tdtunlp-wikipedia_vi_41605", "score": 0.6449366807937622}, {"id": "tdtunlp-wikipedia_vi_33118", "score": 0.6434465646743774}]}
+{"qid": "test_0286", "retrieval": [{"id": "tdtunlp-wikipedia_vi_12689", "score": 0.6224333643913269}, {"id": "tdtunlp-wikipedia_vi_28914", "score": 0.6127067804336548}, {"id": "tdtunlp-wikipedia_vi_64383", "score": 0.6032767295837402}]}
+{"qid": "test_0289", "retrieval": [{"id": "tdtunlp-wikipedia_vi_17488", "score": 0.6267602443695068}, {"id": "tdtunlp-wikipedia_vi_40744", "score": 0.6196692585945129}, {"id": "tdtunlp-wikipedia_vi_9772", "score": 0.6126720309257507}]}
+{"qid": "test_0290", "retrieval": [{"id": "tdtunlp-wikipedia_vi_70444", "score": 0.7696337699890137}, {"id": "tdtunlp-wikipedia_vi_16035", "score": 0.7546215057373047}, {"id": "tdtunlp-wikipedia_vi_18816", "score": 0.6962555646896362}]}
+{"qid": "test_0291", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1772", "score": 0.7648383378982544}, {"id": "tdtunlp-wikipedia_vi_43376", "score": 0.6845918893814087}, {"id": "taidng-UIT-ViQuAD2.0_1798", "score": 0.6721441745758057}]}
+{"qid": "test_0293", "retrieval": [{"id": "tdtunlp-wikipedia_vi_21275", "score": 0.6763372421264648}, {"id": "tdtunlp-wikipedia_vi_43007", "score": 0.647340714931488}, {"id": "tdtunlp-wikipedia_vi_7308", "score": 0.632215142250061}]}
+{"qid": "test_0294", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_1339", "score": 0.6994783282279968}, {"id": "tdtunlp-wikipedia_vi_85230", "score": 0.6883995532989502}, {"id": "tdtunlp-wikipedia_vi_112150", "score": 0.685347318649292}]}
+{"qid": "test_0301", "retrieval": [{"id": "tdtunlp-wikipedia_vi_60993", "score": 0.600071370601654}]}
+{"qid": "test_0302", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3365", "score": 0.6364110708236694}, {"id": "tdtunlp-wikipedia_vi_11435", "score": 0.6354959011077881}, {"id": "tdtunlp-wikipedia_vi_63676", "score": 0.6222162246704102}]}
+{"qid": "test_0304", "retrieval": [{"id": "tdtunlp-wikipedia_vi_68171", "score": 0.6428274512290955}, {"id": "tdtunlp-wikipedia_vi_33220", "score": 0.6098265051841736}, {"id": "tdtunlp-wikipedia_vi_6887", "score": 0.6036868095397949}]}
+{"qid": "test_0306", "retrieval": [{"id": "tdtunlp-wikipedia_vi_63592", "score": 0.6038519144058228}]}
+{"qid": "test_0310", "retrieval": [{"id": "tdtunlp-wikipedia_vi_45036", "score": 0.682284951210022}, {"id": "tdtunlp-wikipedia_vi_87106", "score": 0.6600959300994873}, {"id": "tdtunlp-wikipedia_vi_34334", "score": 0.6504631042480469}]}
+{"qid": "test_0311", "retrieval": [{"id": "tdtunlp-wikipedia_vi_12471", "score": 0.7372807264328003}, {"id": "tdtunlp-wikipedia_vi_103598", "score": 0.7113840579986572}, {"id": "tdtunlp-wikipedia_vi_104818", "score": 0.7105112075805664}]}
+{"qid": "test_0313", "retrieval": [{"id": "tdtunlp-wikipedia_vi_98891", "score": 0.7346444129943848}, {"id": "tdtunlp-wikipedia_vi_18175", "score": 0.6107660531997681}, {"id": "taidng-UIT-ViQuAD2.0_3891", "score": 0.6031615734100342}]}
+{"qid": "test_0318", "retrieval": [{"id": "tdtunlp-wikipedia_vi_92871", "score": 0.6477311849594116}, {"id": "tdtunlp-wikipedia_vi_109441", "score": 0.6184566020965576}]}
+{"qid": "test_0319", "retrieval": [{"id": "tdtunlp-wikipedia_vi_30246", "score": 0.647030234336853}, {"id": "tdtunlp-wikipedia_vi_23421", "score": 0.6018503308296204}]}
+{"qid": "test_0320", "retrieval": [{"id": "tdtunlp-wikipedia_vi_84831", "score": 0.7286046743392944}, {"id": "tdtunlp-wikipedia_vi_84837", "score": 0.6559450626373291}, {"id": "tdtunlp-wikipedia_vi_4842", "score": 0.6551282405853271}]}
+{"qid": "test_0324", "retrieval": [{"id": "tdtunlp-wikipedia_vi_15018", "score": 0.6907516717910767}]}
+{"qid": "test_0325", "retrieval": [{"id": "tdtunlp-wikipedia_vi_13514", "score": 0.6020098328590393}]}
+{"qid": "test_0326", "retrieval": [{"id": "tdtunlp-wikipedia_vi_77319", "score": 0.6227511167526245}]}
+{"qid": "test_0327", "retrieval": [{"id": "tdtunlp-wikipedia_vi_75816", "score": 0.67559415102005}, {"id": "tdtunlp-wikipedia_vi_75814", "score": 0.6436976790428162}, {"id": "tdtunlp-wikipedia_vi_117904", "score": 0.60950767993927}]}
+{"qid": "test_0332", "retrieval": [{"id": "tdtunlp-wikipedia_vi_119557", "score": 0.6104073524475098}, {"id": "tdtunlp-wikipedia_vi_84840", "score": 0.6095354557037354}]}
+{"qid": "test_0333", "retrieval": [{"id": "taidng-UIT-ViQuAD2.0_3520", "score": 0.8595801591873169}, {"id": "tdtunlp-wikipedia_vi_30569", "score": 0.7264225482940674}, {"id": "taidng-UIT-ViQuAD2.0_3521", "score": 0.7210863828659058}]}
+{"qid": "test_0334", "retrieval": [{"id": "tdtunlp-wikipedia_vi_12756", "score": 0.6033024191856384}]}
+{"qid": "test_0337", "retrieval": [{"id": "tdtunlp-wikipedia_vi_44090", "score": 0.6220277547836304}]}
+{"qid": "test_0338", "retrieval": [{"id": "tdtunlp-wikipedia_vi_123880", "score": 0.6721457839012146}, {"id": "tdtunlp-wikipedia_vi_16732", "score": 0.6417337656021118}, {"id": "tdtunlp-wikipedia_vi_60068", "score": 0.6345028877258301}]}
+{"qid": "test_0339", "retrieval": [{"id": "tdtunlp-wikipedia_vi_63884", "score": 0.606437087059021}]}
+{"qid": "test_0340", "retrieval": [{"id": "tdtunlp-wikipedia_vi_21488", "score": 0.6552309989929199}, {"id": "tdtunlp-wikipedia_vi_73388", "score": 0.6335732936859131}, {"id": "tdtunlp-wikipedia_vi_18568", "score": 0.6250779628753662}]}
+{"qid": "test_0341", "retrieval": [{"id": "tdtunlp-wikipedia_vi_85731", "score": 0.6728959083557129}, {"id": "tdtunlp-wikipedia_vi_8330", "score": 0.6459991931915283}]}
+{"qid": "test_0343", "retrieval": [{"id": "tdtunlp-wikipedia_vi_72891", "score": 0.7016717195510864}, {"id": "tdtunlp-wikipedia_vi_32778", "score": 0.6590250134468079}, {"id": "tdtunlp-wikipedia_vi_18585", "score": 0.6579670906066895}]}
+{"qid": "test_0344", "retrieval": [{"id": "tdtunlp-wikipedia_vi_118780", "score": 0.8724076747894287}, {"id": "tdtunlp-wikipedia_vi_118819", "score": 0.755742073059082}, {"id": "tdtunlp-wikipedia_vi_118816", "score": 0.724571704864502}]}
+{"qid": "test_0345", "retrieval": [{"id": "tdtunlp-wikipedia_vi_16035", "score": 0.6219384670257568}]}
+{"qid": "test_0346", "retrieval": [{"id": "tdtunlp-wikipedia_vi_31437", "score": 0.6931414008140564}]}
+{"qid": "test_0349", "retrieval": [{"id": "tdtunlp-wikipedia_vi_22640", "score": 0.6201503872871399}]}
+{"qid": "test_0350", "retrieval": [{"id": "tdtunlp-wikipedia_vi_22951", "score": 0.6596219539642334}, {"id": "tdtunlp-wikipedia_vi_8398", "score": 0.6163597106933594}]}
+{"qid": "test_0352", "retrieval": [{"id": "tdtunlp-wikipedia_vi_13807", "score": 0.6126665472984314}]}
+{"qid": "test_0354", "retrieval": [{"id": "tdtunlp-wikipedia_vi_17844", "score": 0.7061783671379089}, {"id": "tdtunlp-wikipedia_vi_17583", "score": 0.7014157772064209}, {"id": "tdtunlp-wikipedia_vi_26189", "score": 0.6806640625}]}
+{"qid": "test_0355", "retrieval": [{"id": "tdtunlp-wikipedia_vi_30006", "score": 0.6226892471313477}, {"id": "tdtunlp-wikipedia_vi_99442", "score": 0.6197361946105957}]}
+{"qid": "test_0356", "retrieval": [{"id": "tdtunlp-wikipedia_vi_9770", "score": 0.6615711450576782}]}
+{"qid": "test_0358", "retrieval": [{"id": "tdtunlp-wikipedia_vi_10818", "score": 0.6134161353111267}]}
+{"qid": "test_0361", "retrieval": [{"id": "tdtunlp-wikipedia_vi_125420", "score": 0.6065230369567871}, {"id": "tdtunlp-wikipedia_vi_88727", "score": 0.604293704032898}, {"id": "tdtunlp-wikipedia_vi_9893", "score": 0.6032315492630005}]}
+{"qid": "test_0363", "retrieval": [{"id": "tdtunlp-wikipedia_vi_21275", "score": 0.6039125919342041}]}
+{"qid": "test_0364", "retrieval": [{"id": "tdtunlp-wikipedia_vi_116207", "score": 0.6034090518951416}, {"id": "tdtunlp-wikipedia_vi_21948", "score": 0.6010968089103699}]}
+{"qid": "test_0366", "retrieval": [{"id": "tdtunlp-wikipedia_vi_80107", "score": 0.7576690316200256}, {"id": "tdtunlp-wikipedia_vi_79738", "score": 0.6912318468093872}, {"id": "tdtunlp-wikipedia_vi_11853", "score": 0.6695159673690796}]}
+{"qid": "test_0367", "retrieval": [{"id": "tdtunlp-wikipedia_vi_15675", "score": 0.7048720121383667}, {"id": "tdtunlp-wikipedia_vi_33220", "score": 0.6819106340408325}, {"id": "tdtunlp-wikipedia_vi_75368", "score": 0.6594363451004028}]}
+{"qid": "test_0369", "retrieval": [{"id": "tdtunlp-wikipedia_vi_5406", "score": 0.8064810037612915}, {"id": "taidng-UIT-ViQuAD2.0_1379", "score": 0.7846459746360779}, {"id": "tdtunlp-wikipedia_vi_100171", "score": 0.7768837213516235}]}

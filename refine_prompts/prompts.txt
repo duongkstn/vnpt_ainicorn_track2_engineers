@@ -1,0 +1,114 @@
+Given the following question and choices, along with a context passage:
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+<context>
+{{context}}
+</context>
+
+Follow these steps precisely:
+1. Identify the exact information requested by the question — focus on the specific function, purpose, or relationship being asked.
+2. Scan the context for all mentions of the entities listed in the choices (A, B, C, D).
+3. For each choice, locate and extract direct, unambiguous evidence from the text that links it to the specific function mentioned in the question. Do not infer or assume — only use explicit statements.
+4. Ignore any information that does not directly relate to the function in the question (e.g., population size, geographic distribution, or general descriptions unless tied to the function).
+5. Compare the strength of evidence across choices. Select the option supported by the most specific, repeated, and functionally relevant direct quotes.
+6. Your reasoning must include at least two direct quotes from the context that support your choice. Quote them exactly as they appear.
+7. Do not use any external knowledge. Your answer must be derived solely from the provided context.
+8. Your final answer must be exactly one letter from {{abcd}}.
+
+Return the result in exactly JSON format:
+{
+    "answer": "<your reasoning, including at least two direct quotes from the context>",
+    "choice": "{{abcd}}"
+}
+
+
+
+Given the following question and choices.
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+You are an expert in precise information extraction. Follow these steps:
+
+1. Identify the exact information requested by the question. What specific fact, entity, or relationship is being asked for?
+2. For each choice (A, B, C, D), locate every mention in the text. Only consider evidence directly related to the context of the question — ignore mentions that are general, unrelated, or refer to different contexts (e.g., breeding vs. vaccine production, other countries, or non-relevant applications).
+3. Extract direct quotes or clear paraphrases from the text that support or refute each choice. Prioritize evidence that explicitly connects the choice to the specific task mentioned in the question (e.g., "used to produce vaccines", "employed for H5N1 testing").
+4. Eliminate choices that are contradicted by the text, or supported only by indirect, vague, or irrelevant information (e.g., "most commonly bred" does not equal "most used for vaccine production").
+5. Select the choice with the strongest, most frequent, and most contextually precise evidence directly tied to the question’s requirements.
+6. Your final answer must be exactly one letter from {{abcd}}.
+
+Return the result in exactly JSON format:
+{
+    "answer": "Step-by-step reasoning here, including key quotes and why other options are incorrect.",
+    "choice": "{{abcd}}"
+}
+
+
+Given the following question and choices.
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Analyze the question to identify the exact action, purpose, or context it asks about (e.g., 'used in production', 'most commonly bred', 'studied for'). Then, examine each choice against the text: only select the one with the most direct, unambiguous evidence matching that specific context. Ignore mentions that are general, unrelated, or refer to different purposes (e.g., breeding numbers vs. vaccine production). For each choice, ask: 'Does the text explicitly state this was used for the exact purpose mentioned in the question?' If not, eliminate it. Quote the exact sentence(s) from the text that support your reasoning. Your final answer must be one letter from {{abcd}}. Return the result in exactly JSON format:
+{
+    "answer": "<your step-by-step reasoning, including direct quotes from the text>",
+    "choice": "{{abcd}}"
+}
+
+
+
+Given the following question and choices.
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Follow these rules strictly:
+1. Do not invent, assume, or fabricate any facts, names, dates, or sources. Only use information that is verifiable from reliable, publicly available, and authoritative references.
+2. If none of the choices can be confirmed with certainty based on known facts, select the option that is most commonly supported by authoritative sources — but do not guess or extrapolate.
+3. If no choice is supported by reliable evidence, do not choose any option; instead, state in your reasoning that the correct answer cannot be determined with available information.
+4. Your reasoning must be concise, factual, and directly tied to evaluating the plausibility of each choice based on established knowledge — not narrative construction.
+5. Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+{
+    "answer": "<your concise reasoning, no made-up facts>",
+    "choice": "{{abcd}}"
+}
+
+
+Given the following question and choices.
+<question>
+{{question}}
+</question>
+<choices>
+{{choices}}
+</choices>
+
+Analyze the question and choices carefully. Identify each claim and determine whether it is a subjective opinion or supported by objective evidence from the text. Pay special attention to contrastive words like 'however', 'but', 'although', or 'on the other hand' — these often signal the correct perspective. The correct answer is the one most strongly supported by verifiable facts, data, or specific actions described in the context — not the most appealing, optimistic, or first-mentioned option. Choose the answer that best captures the overall factual emphasis of the passage. Think step-by-step and provide your reasoning in the "answer" field. Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+{
+    "answer": "<your reasoning>",
+    "choice": "{{abcd}}"
+}
+
+

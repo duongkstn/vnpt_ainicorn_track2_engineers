@@ -1,0 +1,110 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất chi tiết và có giá trị để phân tích. Dưới đây là phân tích **tại sao prompt hiện tại có thể đã trả lời sai** ví dụ này, cùng với các **nguyên nhân gốc rễ** và **gợi ý cải tiến**.
+
+---
+
+### ✅ **Câu trả lời đúng của ví dụ: B: Khỉ vàng**
+
+Trong toàn bộ đoạn văn, **“khỉ vàng”** được nhắc đến **liên tục và cụ thể** như là loài được sử dụng **phổ biến nhất** trong sản xuất vắc-xin bại liệt và vắc-xin H5N1 ở Việt Nam. Các đoạn sau đây là bằng chứng rõ ràng:
+
+- *“Khỉ vàng là nguồn nguyên liệu đầu để sản xuất hàng chục triệu liều văcxin bại liệt mỗi năm…”*
+- *“Người ta đã sử dụng tế bào thận khỉ vàng để làm công việc đó.”*
+- *“Khỉ ở được chọn là giống khỉ lông vàng đuôi ngắn…”*
+- *“Người ta dùng tế bào thận của loài khỉ vàng để điều chế các loại văcxin…”*
+- *“Đảo Rều… nuôi hơn 1.000 cá thể khỉ vàng phục vụ sản xuất văcxin…”*
+
+Ngay cả khi đoạn văn đề cập đến **khỉ đuôi dài** (được nuôi nhiều nhất về số lượng), thì **khỉ vàng** mới là **loài cụ thể được dùng để sản xuất vắc-xin** — đây là **câu hỏi then chốt**:  
+> “Loài khỉ nào được sử dụng **phổ biến nhất trong sản xuất vắc-xin bại liệt và các loại vắc-xin phòng virus H5N1** ở Việt Nam?”
+
+→ **“Sản xuất vắc-xin”** là trọng tâm, không phải “nuôi nhiều nhất” hay “được dùng trong nghiên cứu tổng thể”.
+
+---
+
+## ❌ **Lý do prompt có thể trả lời sai**
+
+### 1. **Prompt quá chung chung, không hướng dẫn mô hình chú ý đến “từ khóa chức năng”**
+- Prompt yêu cầu: *“Think step-by-step”*, nhưng **không chỉ ra cần phân biệt giữa “được nuôi nhiều nhất” và “được dùng để sản xuất vắc-xin”**.
+- Mô hình có thể bị đánh lừa bởi thông tin **“khỉ đuôi dài được nuôi sinh sản nhiều nhất”** (đoạn III), và nhầm lẫn rằng đó là loài dùng để sản xuất vắc-xin.
+- **Thiếu hướng dẫn phân biệt “tần suất xuất hiện” vs “tính liên quan trực tiếp đến câu hỏi”.**
+
+➡️ **Kết quả**: Mô hình chọn A (Khỉ đuôi dài) — vì nó xuất hiện nhiều hơn trong văn bản, không phải vì nó đúng với câu hỏi.
+
+### 2. **Không yêu cầu trích dẫn bằng chứng cụ thể từ văn bản**
+- Prompt không yêu cầu mô hình **trích dẫn câu trong văn bản** để hỗ trợ câu trả lời.
+- Vì vậy, mô hình có thể “đoán” hoặc “tổng hợp mơ hồ”, thay vì **định vị chính xác** các câu chứa thông tin trả lời.
+
+### 3. **Không nhấn mạnh vào “từ khóa câu hỏi”**
+- Câu hỏi: *“được sử dụng phổ biến nhất **trong sản xuất vắc-xin**…”*
+- Prompt không yêu cầu mô hình **gạch chân hoặc trích dẫn cụm từ khóa** như:  
+  → “sản xuất vắc-xin bại liệt”  
+  → “vắc-xin phòng virus H5N1”  
+  → “tế bào thận khỉ vàng”
+
+➡️ Mô hình có thể chỉ quan tâm đến “khỉ” nói chung, không phân biệt **mục đích sử dụng**.
+
+### 4. **Thiếu hướng dẫn xử lý thông tin “đánh lừa” (distractors)**
+- Văn bản có nhiều thông tin **gây nhiễu**:
+  - Khỉ đuôi dài: nuôi nhiều nhất → **distractor**
+  - Khỉ nâu, khỉ mặt đỏ: chỉ xuất hiện trong một đoạn về Florida → **distractor**
+- Prompt không nói: *“Hãy loại bỏ các lựa chọn không liên quan trực tiếp đến sản xuất vắc-xin tại Việt Nam”*.
+
+➡️ Mô hình không được hướng dẫn để **loại trừ sai lầm do nhiễu thông tin**.
+
+### 5. **Không yêu cầu kiểm tra tính nhất quán giữa câu hỏi và các lựa chọn**
+- Câu hỏi **rất cụ thể về sản xuất vắc-xin** → nhưng prompt không yêu cầu mô hình kiểm tra:  
+  *“Lựa chọn nào có bằng chứng rõ ràng nhất về việc dùng để sản xuất vắc-xin, chứ không chỉ nghiên cứu hay nuôi?”*
+
+---
+
+## ✅ **Gợi ý cải tiến prompt để tránh lỗi này**
+
+Dưới đây là phiên bản **prompt đã được tối ưu** để xử lý chính xác các câu hỏi dạng này:
+
+```text
+Given the following question and choices.
+
+<question>
+{{question}}
+</question>
+
+<choices>
+{{choices}}
+</choices>
+
+Carefully analyze the question. Identify the **exact key action or purpose** (e.g., “used in production of vaccines”, “used for research”, “most commonly bred”).  
+Then, scan the text for **specific sentences** that directly support each choice.  
+**Prioritize evidence that matches the specific purpose in the question**, not general mentions.  
+Ignore distractors (e.g., “most commonly bred” vs “used for vaccine production”).  
+If a choice is mentioned only in a different context (e.g., in Florida, or for general research), eliminate it.  
+Only select the choice with the **strongest, most direct textual evidence** matching the question’s exact requirement.
+
+Think step-by-step and provide your reasoning in the "answer" field.  
+Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field.
+
+Return the result in exactly JSON format:
+
+{
+    "answer": "<your step-by-step reasoning, quoting relevant sentences from the text>",
+    "choice": "{{abcd}}"
+}
+```
+
+---
+
+## 📌 Kết luận
+
+| Nguyên nhân sai | Giải pháp |
+|----------------|-----------|
+| Mô hình nhầm “nuôi nhiều nhất” với “dùng để sản xuất vắc-xin” | Yêu cầu phân biệt rõ ràng mục đích sử dụng |
+| Không trích dẫn bằng chứng cụ thể | Bắt buộc trích dẫn câu trong văn bản |
+| Bị nhiễu bởi distractors | Hướng dẫn loại trừ lựa chọn không liên quan trực tiếp |
+| Không tập trung vào từ khóa câu hỏi | Yêu cầu xác định và giữ trọng tâm từ khóa |
+| Prompt quá chung chung | Thêm hướng dẫn chi tiết về cách xử lý văn bản khoa học |
+
+👉 **Với prompt mới này, mô hình sẽ không còn chọn A (khỉ đuôi dài) nữa — mà sẽ chọn B (khỉ vàng) với lý do rõ ràng, có trích dẫn, và loại bỏ nhiễu.**
+
+Nếu bạn cần, mình có thể giúp bạn **tự động hóa việc kiểm tra prompt** này với nhiều ví dụ tương tự để đảm bảo độ chính xác cao.
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt lacked explicit guidance on how to handle distractors, prioritize direct evidence over frequency of mention, and align choices with the precise functional intent in the question. Based on the feedback, key error patterns include: (1) confusing general prevalence with specific usage, (2) ignoring context-dependent keywords (e.g., 'production of vaccines'), (3) failing to explicitly anchor reasoning to textual evidence, and (4) not instructing the model to eliminate irrelevant or mismatched options. The improved prompt must enforce step-by-step analysis focused on matching the question's core action (e.g., 'used in production') with the most direct textual support, while explicitly requiring the rejection of distractors and citation of supporting phrases. This approach generalizes across question types without overfitting to any single example, ensuring robustness in scientific, factual, or contextual multiple-choice reasoning tasks.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\nAnalyze the question to identify the exact action, purpose, or context it asks about (e.g., 'used in production', 'most commonly bred', 'studied for'). Then, examine each choice against the text: only select the one with the most direct, unambiguous evidence matching that specific context. Ignore mentions that are general, unrelated, or refer to different purposes (e.g., breeding numbers vs. vaccine production). For each choice, ask: 'Does the text explicitly state this was used for the exact purpose mentioned in the question?' If not, eliminate it. Quote the exact sentence(s) from the text that support your reasoning. Your final answer must be one letter from {{abcd}}. Return the result in exactly JSON format:\n{\n    \"answer\": \"<your step-by-step reasoning, including direct quotes from the text>\",\n    \"choice\": \"{{abcd}}\"\n}"
+}

@@ -1,0 +1,155 @@
+Cảm ơn bạn đã cung cấp một ví dụ rất chi tiết và phức tạp — đây là một bài toán vật lý dao động điều hòa với sự khác biệt tinh vi giữa hai hệ con lắc lò xo, và việc mô hình AI của bạn trả lời sai cho thấy có thể có một số vấn đề trong cách thiết kế prompt. Dưới đây là phân tích **chi tiết các lý do tại sao prompt hiện tại có thể đã sai** trong ví dụ này, kèm theo **gợi ý cải tiến** để khắc phục.
+
+---
+
+### ✅ **1. Vấn đề: Prompt quá “trừu tượng” và thiếu hướng dẫn về cách xử lý bài toán vật lý**
+
+**Prompt hiện tại:**
+> Think step-by-step and provide your reasoning in the "answer" field.  
+> Your final answer must be one letter from {{abcd}}. Put this letter only in the "choice" field
+
+➡️ **Vấn đề:**  
+Prompt này **không yêu cầu mô hình phải hiểu vật lý**, không nhắc đến **bảo toàn năng lượng**, **dao động điều hòa**, hay **động năng cực đại trong con lắc lò xo** — những kiến thức **bắt buộc** để giải bài này.
+
+- Trong bài toán, **khối lượng thứ nhất** dao động với biên độ $ A $, không có vận tốc ban đầu → năng lượng toàn phần = thế năng cực đại = $ \frac{1}{2}kA^2 $ → động năng cực đại = $ \frac{1}{2}kA^2 $.
+- **Khối lượng thứ hai** có cùng biên độ $ A $, **nhưng có vận tốc ban đầu $ v_0 $** → năng lượng toàn phần = thế năng + động năng tại vị trí biên = $ \frac{1}{2}kA^2 + \frac{1}{2}mv_0^2 $.
+- Do đó, **động năng cực đại** của khối lượng thứ hai = năng lượng toàn phần = $ \frac{1}{2}kA^2 + \frac{1}{2}mv_0^2 $.
+- Ta biết: $ \omega = \sqrt{\frac{k}{m}} \Rightarrow k = m\omega^2 $
+- Thay vào:  
+  $$
+  \text{Động năng cực đại}_2 = \frac{1}{2}m\omega^2 A^2 + \frac{1}{2}mv_0^2 = \frac{1}{2}m\omega^2 A^2 \left(1 + \frac{v_0^2}{\omega^2 A^2}\right)
+  $$
+- Động năng cực đại của khối 1: $ \frac{1}{2}m\omega^2 A^2 $
+
+→ Tỉ số = $ 1 + \left(\frac{v_0}{\omega A}\right)^2 $
+
+→ **Đáp án đúng: C**
+
+**Tại sao AI có thể sai?**  
+- Nếu prompt không nhắc đến **bảo toàn cơ năng**, **động năng cực đại = cơ năng toàn phần trong dao động điều hòa**, hoặc **mối liên hệ giữa $ \omega, k, m $**, thì mô hình có thể:
+  - Nhầm giữa **biên độ** và **vận tốc ban đầu**.
+  - Không nhận ra rằng **vận tốc ban đầu tại biên** làm tăng năng lượng toàn phần.
+  - Đánh giá sai các biểu thức đại số (ví dụ: nhầm $ \frac{v_0^2}{A^2} $ với $ \frac{v_0^2}{\omega^2 A^2} $).
+  - Chọn đáp án đơn giản như A (1) vì nghĩ “cùng biên độ thì cùng năng lượng”.
+
+👉 **Kết luận:** Prompt **không cung cấp đủ bối cảnh vật lý** để mô hình suy luận đúng.
+
+---
+
+### ✅ **2. Vấn đề: Prompt không yêu cầu phân tích từng thành phần của đáp án**
+
+Prompt chỉ nói: “Think step-by-step” — nhưng không chỉ định **các bước cụ thể** cần thực hiện.
+
+➡️ **AI có thể làm theo cách “ngẫu nhiên”**:
+- “Hai khối lượng giống nhau, cùng lò xo, cùng biên độ → chắc là bằng nhau → chọn A”
+- Hoặc “có vận tốc ban đầu → chắc là nhân với $ v_0^2 $ → chọn D hoặc G”
+
+➡️ **Không có hướng dẫn nào để mô hình:**
+- Viết biểu thức năng lượng cho mỗi trường hợp.
+- So sánh tỉ lệ.
+- Đơn vị hóa (kiểm tra $ \frac{v_0}{\omega A} $ là không thứ nguyên → hợp lý).
+- Loại bỏ các đáp án sai về mặt thứ nguyên (ví dụ: F, G, H, I, J có đơn vị sai).
+
+👉 **Kết luận:** Prompt **thiếu hướng dẫn bước logic** cho bài toán vật lý định lượng.
+
+---
+
+### ✅ **3. Vấn đề: Số lượng đáp án quá nhiều (10 lựa chọn) — không có chiến lược loại trừ**
+
+Có **10 đáp án**, nhiều trong số đó **gần giống nhau về mặt hình thức** (chỉ khác ở $ \omega $, $ k $, $ A^2 $, bình phương hay không).
+
+➡️ AI không được hướng dẫn **kiểm tra thứ nguyên** hoặc **tính hợp lý vật lý**:
+- Ví dụ: $ \frac{v_0}{A} $ có đơn vị $ s^{-1} $, nhưng trong biểu thức cộng với 1 → **vô lý** → loại F, G, J.
+- $ \frac{v_0^2}{kA^2} $: $ k $ có đơn vị N/m = kg/s² → $ \frac{(m²/s²)}{(kg/s²) \cdot m²} = \frac{1}{kg} $ → không phải số không thứ nguyên → **sai** → loại H, I.
+- Chỉ có C và D là không thứ nguyên → chọn C vì có “+1”.
+
+👉 **Prompt hiện tại không dạy AI cách “loại trừ đáp án sai”** — một kỹ năng quan trọng trong trắc nghiệm vật lý.
+
+---
+
+### ✅ **4. Vấn đề: Không có ví dụ minh họa (few-shot learning)**
+
+Prompt hiện tại là **zero-shot** — không có ví dụ nào để AI học cách xử lý bài toán tương tự.
+
+➡️ Với bài toán phức tạp như thế này, **zero-shot thường thất bại** nếu không có kiến thức nền vững.
+
+👉 **Giải pháp:** Thêm 1–2 ví dụ tương tự vào prompt để AI học mẫu.
+
+---
+
+### ✅ **5. Vấn đề: Định dạng JSON có thể gây nhầm lẫn nếu AI không được huấn luyện kỹ**
+
+Prompt yêu cầu:
+```json
+{
+    "answer": "<your reasoning>",
+    "choice": "{{abcd}}"
+}
+```
+
+➡️ Nếu AI không được huấn luyện kỹ để xuất đúng định dạng (hoặc bị giới hạn bởi model nhỏ), nó có thể:
+- Thêm dấu ngoặc kép thừa.
+- Viết “C” thay vì “C” trong “choice”.
+- Viết “answer” bằng tiếng Anh nhưng “choice” bằng tiếng Việt → gây lỗi.
+
+Tuy nhiên, đây là vấn đề phụ — **không phải nguyên nhân chính** khiến AI chọn sai đáp án.
+
+---
+
+## ✅ **TỔNG KẾT: 5 LÝ DO CHÍNH PROMPT BỊ SAI**
+
+| Nguyên nhân | Mô tả | Hậu quả |
+|------------|-------|---------|
+| 1. Thiếu hướng dẫn vật lý | Không nhắc đến bảo toàn năng lượng, $ \omega = \sqrt{k/m} $, động năng cực đại = cơ năng | AI không hiểu bản chất bài toán |
+| 2. Không yêu cầu phân tích từng bước | “Think step-by-step” quá chung chung | AI suy luận ngẫu nhiên, không logic |
+| 3. Không hướng dẫn loại trừ đáp án | Không dạy kiểm tra thứ nguyên, tính hợp lý | AI chọn đáp án gần đúng nhưng sai về đơn vị |
+| 4. Zero-shot không đủ | Không có ví dụ minh họa | Không học được cách xử lý bài toán tương tự |
+| 5. Số lượng đáp án quá lớn | 10 lựa chọn, nhiều đáp án “gây nhiễu” | AI dễ bị đánh lừa bởi biểu thức giống nhau |
+
+---
+
+## ✅ **GỢI Ý CẢI TIẾN PROMPT (Phiên bản tối ưu)**
+
+```text
+Given the following physics problem and multiple choices. This is a harmonic oscillator problem. Remember:
+- In a spring-mass system on a frictionless surface, the maximum kinetic energy equals the total mechanical energy.
+- Total mechanical energy at any point is $ E = \frac{1}{2}kx^2 + \frac{1}{2}mv^2 $.
+- At the amplitude position (x = A), the velocity is zero for the first mass, so $ E_1 = \frac{1}{2}kA^2 $.
+- For the second mass, it is released from x = A with initial velocity $ v_0 $, so $ E_2 = \frac{1}{2}kA^2 + \frac{1}{2}mv_0^2 $.
+- Also, $ \omega = \sqrt{\frac{k}{m}} \Rightarrow k = m\omega^2 $.
+
+Use these principles to compute the ratio of maximum kinetic energy of mass 2 to mass 1.
+
+Step-by-step reasoning must include:
+1. Write expression for E1 and E2.
+2. Substitute k = mω² into E2.
+3. Compute the ratio E2/E1.
+4. Check units: All terms in the ratio must be dimensionless.
+5. Eliminate incorrect options based on dimensional analysis.
+
+Your final answer must be one letter from the choices (A–J). Return the result in exactly JSON format:
+
+{
+    "answer": "Your step-by-step reasoning here, clearly showing substitution and simplification.",
+    "choice": "C"
+}
+```
+
+---
+
+## ✅ **KẾT LUẬN**
+
+Prompt gốc **không đủ để xử lý bài toán vật lý định lượng phức tạp** vì nó thiếu:
+- **Kiến thức nền**,  
+- **Hướng dẫn bước cụ thể**,  
+- **Chiến lược loại trừ**,  
+- **Ví dụ minh họa**.
+
+👉 **Cải tiến prompt theo hướng “guided reasoning”** như trên sẽ **tăng đáng kể độ chính xác** — đặc biệt với các bài toán vật lý có nhiều đáp án nhiễu.
+
+Nếu bạn cần, tôi có thể giúp bạn tạo **một bộ few-shot examples** (3–5 ví dụ tương tự) để nhúng vào prompt, giúp mô hình học mẫu một cách hiệu quả hơn.
+><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><
+{
+    "improvement_reasoning": "The original prompt is too generic and fails to guide the model through the necessary cognitive steps for solving quantitative, multi-choice problems—especially in domains like physics or mathematics where reasoning must be structured, dimensionally consistent, and error-resistant. Based on the feedback, key improvements include: (1) Explicitly requiring the model to identify and apply domain-specific principles (e.g., conservation laws, formulas, or relationships) relevant to the question; (2) Mandating step-by-step reasoning that includes formulating expressions, substituting known relationships, simplifying, and checking dimensional consistency to eliminate incorrect options; (3) Enforcing a systematic elimination of implausible choices based on logical or dimensional flaws, not just intuition. These steps are generalizable across quantitative multiple-choice problems and prevent overfitting to any single example. The revised prompt avoids examples or external context, focusing purely on actionable, transferable reasoning protocols. The JSON structure remains unchanged to maintain compatibility.",
+    "better_prompt": "Given the following question and choices.\n<question>\n{{question}}\n</question>\n\n<choices>\n{{choices}}\n</choices>\n\nAnalyze the problem step-by-step using the following protocol:\n1. Identify and apply any relevant physical, mathematical, or logical principles implied by the question (e.g., conservation laws, formulas, proportional relationships).\n2. Write explicit expressions or equations for the quantities involved, substituting known relationships (e.g., k = mω², E = 1/2 kA², etc.) where applicable.\n3. Simplify expressions and compute the required ratio, difference, or value.\n4. Check that all terms in your final expression are dimensionally consistent and make physical sense—eliminate any choices that violate unit consistency or logical constraints.\n5. Select the choice that matches your result and is not contradicted by the above analysis.\n\nYour final answer must be one letter from {{abcd}}. Return the result in exactly JSON format:\n{\n    \"answer\": \"Your step-by-step reasoning here, clearly showing application of principles, substitutions, simplifications, and elimination of incorrect options.\",\n    \"choice\": \"{{abcd}}\"\n}"
+}
