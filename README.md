@@ -131,7 +131,7 @@ tree ./logging
 
 
 
-Đội chơi chưa thể generate ra file `submission_time.csv`. Nguyên nhân:
+Đội chơi chưa thể generate ra file `submission_time.csv` ở Docker, tuy nhiên đã add vào code github (`submit_time.py`). Nguyên nhân:
 - BTC Update document mà không thông báo gì, đội chơi mới biết tin lúc 0h ngày 20 tháng 12.
 - Docker đội chơi đã đóng và đưa lên Docker Hub, và trong sáng thứ 7 ngày 20 tháng 12 không thể code thêm phần `submission_time.csv` ngay lập tức (Do điều kiện máy móc ở nhà không đủ để build Docker).
 

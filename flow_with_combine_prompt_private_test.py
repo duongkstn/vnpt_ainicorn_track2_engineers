@@ -5,7 +5,7 @@ from tqdm import tqdm
 import pandas as pd
 import requests
 import string
-
+import time
 model_name2model_code = {
     "LLM large": "vnptai-hackathon-large",
     "LLM small": "vnptai-hackathon-small",
@@ -102,6 +102,7 @@ if __name__ == "__main__":
     dataset_name = "private_test"
     data = json.load(open(f"{current_dir}/AInicorns_TheBuilder_public_v1.1/data/{dataset_name}.json"))
     jsonl_file = f"{current_dir}/results_private_test/{dataset_name}_result_with_combine_prompt_{model_name}.jsonl"
+    time_file = f"{current_dir}/results_private_test/time_{dataset_name}_result_with_combine_prompt_{model_name}.json"
     appeared_qid = []
     lines_ok = []
 
@@ -125,7 +126,7 @@ if __name__ == "__main__":
         f.write("\n".join(lines_ok))
         f.write("\n")
     # exit(0)
-
+    times = {}
     with open(jsonl_file, 'a') as f:
         for x in tqdm(data):
             qid = x["qid"]
@@ -134,7 +135,12 @@ if __name__ == "__main__":
                 continue
             question = x["question"]
             choices = x["choices"]
+            start = time.time()
             answer = simple_query(question, choices)
+            end = time.time()
+            times[qid] = end - start
             d = x.copy()
             d["answer"] = answer
             f.write(json.dumps(d, ensure_ascii=False) + "\n")
+    with open(time_file, 'w') as f:
+        json.dump(times, f, indent=4, ensure_ascii=False)

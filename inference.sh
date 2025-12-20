@@ -43,4 +43,8 @@ python3 norm_jsonl.py -i "private_test_result_retrieval2_LLM small.jsonl"
 
 echo ">>> run submit_ensemble_private_test.py ."
 python3 submit_ensemble_private_test.py
+
+echo ">>> run submit_time.py ."
+python3 submit_time.py
+
 echo "FINISHED INFERENCE - TEAM: ENGINEERS . !"
